@@ -88,3 +88,13 @@ Mapeado ID:
 | RF.ID.01  |         | 4             | 3             | Proponer datos al mapa de datos                   |
 | RF.ID.02  |         | 5             | 4             | Proponer metadatos para los datos identificados    |
 | RF.ID.03  |         | 3             | 5             | Solicitar informes de calidad del dato            |
+
+Para los usuarios que hacen del rol de gestores de seguridad tenemos los siguientes requisitos funcionales:
+
+`RF.GS.01:` Administrar permisos de acceso
+Los gestores de seguridad podrán administrar los permisos de acceso a los distintos tipos de usuario (implicados, gestores, etc.) para que puedan acceder a los recursos gestionados por la herramienta.
+
+Mapeado GS:
+| **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
+|-----------|---------|---------------|---------------|---------------------------------------------------|
+| RF.GS.01  |         | 4             | 3             | Administrar permisos de acceso a los distintos tipos de usuario |

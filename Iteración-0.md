@@ -98,3 +98,21 @@ Mapeado GS:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.GS.01  |         | 4             | 3             | Administrar permisos de acceso a los distintos tipos de usuario |
+
+Para los usuarios que hacen del rol de gestores de calidad de datos tenemos los siguientes requisitos funcionales:
+
+`RF.GD.01:` Realizar mediciones de calidad de datos
+Los gestores de calidad de datos podrán realizar mediciones de calidad sobre los mapas de activos de datos.
+
+`RF.GD.02:` Realizar evaluaciones de calidad de datos
+Los gestores de calidad de datos podrán llevar a cabo evaluaciones de calidad sobre los mapas de activos de datos.
+
+`RF.GD.03:` Realizar reportes de calidad de datos
+Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los mapas de activos de datos y enviarlos a quienes lo soliciten.
+
+Mapeado GS:
+| **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
+|-----------|---------|---------------|---------------|---------------------------------------------------|
+| RF.GD.01  |         | 4             | 3             | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GD.02  |         | 5             | 4             | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GD.03  |         | 3             | 5             | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |

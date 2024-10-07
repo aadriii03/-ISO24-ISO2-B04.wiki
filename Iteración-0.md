@@ -17,8 +17,9 @@ Para organizar nuestro proyecto decidimos asignar lo siguiente a los diferentes 
 * Jefe de proyecto: Encargado de tomar las decisiones del proyecto en caso de existir alguna duda referente al mismo.
 Aunque en ocasiones especiales donde necesitamos los puntos de vista del equipo entero nos reunimos para tomar decisiones conjuntas.
 
-# Requisitos funcionales 
+# 2. Requisitos funcionales 
 En la descripción del sistema Metadata Management & Explorer se identifican distintos tipos de usuarios en función de su interacción con los datos. En total se distinguen 5 tipos de usuarios: 
+
 **1. Propietarios de los datos (PD):**
 > Personas de  la organización a las que se le asigna la responsabilidad de mantener actualizada la información sobre los datos, los flujos de aprobación de los metadatos y otras operaciones. En la especificación de los requisitos, aquellos que contengan una estructura similar a RF.PD.X, se referirán a este tipo de usuario.
 

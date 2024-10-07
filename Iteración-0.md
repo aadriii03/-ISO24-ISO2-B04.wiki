@@ -32,6 +32,6 @@ En la descripción del sistema Metadata Management & Explorer se identifican dis
 > Serán los encargados de definir, ejecutar y reportar los procedimientos de calidad de datos. En la especificación de los requisitos, aquellos que contengan una estructura similar a RF.GC.X, se referirán a este tipo de usuario.
 
 **5. Usuarios de los metadatos (UM): **
-Pueden acceder a los metadatos para consultar aquellos técnicos y operativos que tienen permisos, permitiendo desarrollar sus aplicaciones. En la especificación de los requisitos, aquellos que contengan una estructura similar a RF.UM.X, se referirán a este tipo de usuario.
+> Pueden acceder a los metadatos para consultar aquellos técnicos y operativos que tienen permisos, permitiendo desarrollar sus aplicaciones. En la especificación de los requisitos, aquellos que contengan una estructura similar a RF.UM.X, se referirán a este tipo de usuario.
 
 ## 2.1. Explicación de los requisitos para cada usuario

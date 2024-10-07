@@ -42,21 +42,21 @@ Para los usuarios que hacen del rol de propietario de los datos tenemos los sigu
 `RF.PD.01:` Configurar proyectos para el mapa de activos de datos
 Los propietarios de los datos podrán configurar proyectos para la creación de un mapa de activos de datos relacionado con uno o varios procesos de negocio.
 
-RF.PD.02: Seleccionar colaboradores para el proyecto
+`RF.PD.02:` Seleccionar colaboradores para el proyecto
 Los propietarios de los datos podrán seleccionar e incorporar a los implicados de los datos como colaboradores específicos de un proyecto, habilitándolos en la ejecución del mismo y definiendo los aspectos de seguridad necesarios para acceder a los datos.
 
-RF.PD.03: Identificar, clasificar y categorizar los datos
+`RF.PD.03:` Identificar, clasificar y categorizar los datos
 Los propietarios de los datos podrán identificar los datos incluidos en el proyecto, clasificándolos y categorizándolos de manera adecuada, o bien aprobar las propuestas realizadas por otros implicados.
 
-RF.PD.04: Seleccionar orígenes de datos
+`RF.PD.04:` Seleccionar orígenes de datos
 Los propietarios de los datos podrán seleccionar los orígenes de datos desde donde identificar los datos relevantes para el proyecto.
 
-RF.PD.05: Aprobar o rechazar flujos de trabajo
+`RF.PD.05:` Aprobar o rechazar flujos de trabajo
 Los propietarios de los datos podrán aprobar o rechazar los resultados de los flujos de trabajo correspondientes a los procesos de gestión de los datos.
 
-RF.PD.06: Asignar tareas mediante sistema de ticketing
+`RF.PD.06:` Asignar tareas mediante sistema de ticketing
 Los propietarios de los datos podrán asignar tareas a los implicados del proyecto mediante un sistema de ticketing para gestionar las actividades de colaboración.
 
-RF.PD.07: Finalizar proyectos
+`RF.PD.07:` Finalizar proyectos
 Los propietarios de los datos podrán dar por finalizados los proyectos una vez completadas todas las tareas y flujos de trabajo.
 

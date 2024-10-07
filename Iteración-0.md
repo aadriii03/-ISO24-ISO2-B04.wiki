@@ -110,9 +110,19 @@ Los gestores de calidad de datos podrán llevar a cabo evaluaciones de calidad s
 `RF.GD.03:` Realizar reportes de calidad de datos
 Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los mapas de activos de datos y enviarlos a quienes lo soliciten.
 
-Mapeado GS:
+Mapeado GD:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.GD.01  |         | 4             | 3             | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
 | RF.GD.02  |         | 5             | 4             | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
 | RF.GD.03  |         | 3             | 5             | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
+
+Para los usuarios que hacen del rol de usuarios de metadatos tenemos los siguientes requisitos funcionales:
+
+`RF.UM.01:` Acceder a los metadatos
+Los usuarios de metadatos podrán acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad que pueden tener.
+
+Mapeado UM: 
+| **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
+|-----------|---------|---------------|---------------|---------------------------------------------------|
+| RF.UM.01  |         | 4             | 3             | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad |

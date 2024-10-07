@@ -113,8 +113,8 @@ Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los 
 Mapeado GC:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GC.01  |CDU11, CDU1| 4             | 3             | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.02  |CDU1, CDU10| 5             | 4             | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.01  |CDU11,CDU1| 4             | 3             | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.02  |CDU1,CDU10| 5             | 4             | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
 | RF.GC.03  |  CDU9   | 3             | 5             | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
 
 Para los usuarios que hacen del rol de usuarios de metadatos tenemos los siguientes requisitos funcionales:

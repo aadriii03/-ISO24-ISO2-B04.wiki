@@ -63,13 +63,13 @@ Los propietarios de los datos podrán dar por finalizados los proyectos una vez 
 Mapeado PD:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.PD.01  |         | 4             | 3             | Configurar proyectos para el mapa de activos de datos |
-| RF.PD.02  |         | 3             | 4             | Seleccionar colaboradores para el proyecto         |
-| RF.PD.03  |         | 5             | 5             | Identificar, clasificar y categorizar los datos    |
-| RF.PD.04  |         | 4             | 6             | Seleccionar orígenes de datos                     |
-| RF.PD.05  |         | 3             | 7             | Aprobar o rechazar flujos de trabajo              |
-| RF.PD.06  |         | 2             | 8             | Asignar tareas mediante sistema de ticketing      |
-| RF.PD.07  |         | 5             | 9             | Finalizar proyectos                               |
+| RF.PD.01  |  CDU1   | 4             | 3             | Configurar proyectos para el mapa de activos de datos |
+| RF.PD.02  |  CDU4   | 3             | 4             | Seleccionar colaboradores para el proyecto         |
+| RF.PD.03  |CDU5, CDU3| 5             | 5             | Identificar, clasificar y categorizar los datos    |
+| RF.PD.04  |  CDU6   | 4             | 6             | Seleccionar orígenes de datos                     |
+| RF.PD.05  |CDU7, CDU9| 3             | 7             | Aprobar o rechazar flujos de trabajo              |
+| RF.PD.06  |  CDU2   | 2             | 8             | Asignar tareas mediante sistema de ticketing      |
+| RF.PD.07  |  CDU12  | 5             | 9             | Finalizar proyectos                               |
 
 Para los usuarios que hacen del rol de implicados en los datos tenemos los siguientes requisitos funcionales:
 
@@ -85,9 +85,9 @@ Los implicados en los datos podrán solicitar informes sobre la calidad de los d
 Mapeado ID: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.ID.01  |         | 4             | 3             | Proponer datos al mapa de datos                   |
-| RF.ID.02  |         | 5             | 4             | Proponer metadatos para los datos identificados    |
-| RF.ID.03  |         | 3             | 5             | Solicitar informes de calidad del dato            |
+| RF.ID.01  |  CDU1   | 4             | 3             | Proponer datos al mapa de datos                   |
+| RF.ID.02  |  CDU8   | 5             | 4             | Proponer metadatos para los datos identificados   |
+| RF.ID.03  |CDU9, CDU10| 3             | 5             | Solicitar informes de calidad del dato            |
 
 Para los usuarios que hacen del rol de gestores de seguridad tenemos los siguientes requisitos funcionales:
 
@@ -97,25 +97,25 @@ Los gestores de seguridad podrán administrar los permisos de acceso a los disti
 Mapeado GS:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GS.01  |         | 4             | 3             | Administrar permisos de acceso a los distintos tipos de usuario |
+| RF.GS.01  |  CDU7   | 4             | 3             | Administrar permisos de acceso a los distintos tipos de usuario |
 
 Para los usuarios que hacen del rol de gestores de calidad de datos tenemos los siguientes requisitos funcionales:
 
-`RF.GD.01:` Realizar mediciones de calidad de datos
+`RF.GC.01:` Realizar mediciones de calidad de datos
 Los gestores de calidad de datos podrán realizar mediciones de calidad sobre los mapas de activos de datos.
 
-`RF.GD.02:` Realizar evaluaciones de calidad de datos
+`RF.GC.02:` Realizar evaluaciones de calidad de datos
 Los gestores de calidad de datos podrán llevar a cabo evaluaciones de calidad sobre los mapas de activos de datos.
 
-`RF.GD.03:` Realizar reportes de calidad de datos
+`RF.GC.03:` Realizar reportes de calidad de datos
 Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los mapas de activos de datos y enviarlos a quienes lo soliciten.
 
-Mapeado GD:
+Mapeado GC:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GD.01  |         | 4             | 3             | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GD.02  |         | 5             | 4             | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GD.03  |         | 3             | 5             | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
+| RF.GC.01  |CDU11, CDU1| 4             | 3             | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.02  |CDU1, CDU10| 5             | 4             | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.03  |  CDU9   | 3             | 5             | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
 
 Para los usuarios que hacen del rol de usuarios de metadatos tenemos los siguientes requisitos funcionales:
 
@@ -125,7 +125,7 @@ Los usuarios de metadatos podrán acceder a los metadatos y a los distintos tipo
 Mapeado UM: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.UM.01  |         | 4             | 3             | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad |
+| RF.UM.01  |CDU9, CDU7| 4             | 3             | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad |
 
 ## 2.2. Definición de los casos de uso 
 | **CDU** | **Definición**                                                                                                      |

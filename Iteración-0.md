@@ -125,7 +125,7 @@ Los usuarios de metadatos podrán acceder a los metadatos y a los distintos tipo
 Mapeado UM: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.UM.01  |CDU9, CDU7| 4             | 3             | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad |
+| RF.UM.01  |CDU9,CDU7| 4             | 3             | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad |
 
 ## 2.2. Definición de los casos de uso 
 | **CDU** | **Definición**                                                                                                      |

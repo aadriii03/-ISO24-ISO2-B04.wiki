@@ -126,3 +126,19 @@ Mapeado UM:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.UM.01  |         | 4             | 3             | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad |
+
+## 2.2. Definición de los casos de uso 
+| **CDU** | **Definición**                                                                                                      |
+|---------|---------------------------------------------------------------------------------------------------------------------|
+| CDU1    | Elaborar un mapa de activos de datos de la organización                                                            |
+| CDU2    | Documentar los procesos de negocio en los que se usan esos datos                                                  |
+| CDU3    | Identificar y documentar los requisitos de datos                                                                   |
+| CDU4    | Identificar quién está implicado en los proyectos de los datos                                                     |
+| CDU5    | Clasificar los datos en categorías tales como confidenciales, no confidenciales, etc.                              |
+| CDU6    | Definir dominios de datos como categorías grandes donde englobar varios conjuntos (ejemplo: RRHH, contabilidad)    |
+| CDU7    | Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato                          |
+| CDU8    | Crear nuevos metadatos de negocio, técnicos y operativos para rellenar glosarios, catálogos y diccionarios de datos |
+| CDU9    | Disponer de un sistema de solicitud, alertas y avisos sobre los conjuntos de datos de los que somos propietarios o solicitamos acceso |
+| CDU10   | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorios |
+| CDU11   | Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico                     |
+| CDU12   | Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato   |

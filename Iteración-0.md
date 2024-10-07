@@ -60,6 +60,7 @@ Los propietarios de los datos podrán asignar tareas a los implicados del proyec
 `RF.PD.07:` Finalizar proyectos
 Los propietarios de los datos podrán dar por finalizados los proyectos una vez completadas todas las tareas y flujos de trabajo.
 
+Mapeado PD:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.PD.01  |         | 4             | 3             | Configurar proyectos para el mapa de activos de datos |
@@ -69,3 +70,21 @@ Los propietarios de los datos podrán dar por finalizados los proyectos una vez 
 | RF.PD.05  |         | 3             | 7             | Aprobar o rechazar flujos de trabajo              |
 | RF.PD.06  |         | 2             | 8             | Asignar tareas mediante sistema de ticketing      |
 | RF.PD.07  |         | 5             | 9             | Finalizar proyectos                               |
+
+Para los usuarios que hacen del rol de implicados en los datos tenemos los siguientes requisitos funcionales:
+
+`RF.ID.01:` Proponer datos al mapa de datos
+Los implicados en los datos podrán proponer datos para ser incorporados al mapa de datos.
+
+`RF.ID.02:` Proponer metadatos para los datos
+Los implicados en los datos podrán proponer metadatos para los datos identificados, utilizando las funcionalidades de descubrimiento de datos en los repositorios de datos.
+
+`RF.ID.03:` Solicitar informes de calidad del dato
+Los implicados en los datos podrán solicitar informes sobre la calidad de los datos.
+
+Mapeado ID: 
+| **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
+|-----------|---------|---------------|---------------|---------------------------------------------------|
+| RF.ID.01  |         | 4             | 3             | Proponer datos al mapa de datos                   |
+| RF.ID.02  |         | 5             | 4             | Proponer metadatos para los datos identificados    |
+| RF.ID.03  |         | 3             | 5             | Solicitar informes de calidad del dato            |

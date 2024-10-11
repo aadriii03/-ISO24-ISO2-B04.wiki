@@ -5,7 +5,7 @@ Dentro del equipo nos dividimos en los diferentes roles que se precisan para lle
 **Especialistas en requisitos / Analistas:** Reparto de actividades entre 
 Adrián y Sergio para la identificación y documentación de requisitos.
 
-**Diseñadores / Implementadores: ** Asignación de tareas de diseño y 
+**Diseñadores / Implementadores:** Asignación de tareas de diseño y 
 desarrollo del sistema a Laura y Jero.
 
 **Testers:** Reparto de las tareas de testing y 

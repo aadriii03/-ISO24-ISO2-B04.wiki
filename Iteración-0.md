@@ -35,9 +35,14 @@ En la descripción del sistema Metadata Management & Explorer se identifican dis
 **5. Usuarios de los metadatos (UM):**
 > Pueden acceder a los metadatos para consultar aquellos técnicos y operativos que tienen permisos, permitiendo desarrollar sus aplicaciones. En la especificación de los requisitos, aquellos que contengan una estructura similar a RF.UM.X, se referirán a este tipo de usuario.
 
+**Casos de Uso que definen la línea base**
+CDU 1: Elaborar un mapa de activos de datos de la organización
+CDU 3: Identificar y documentar los requisitos de los datos
+
+
 ## 2.1. Explicación de los requisitos para cada usuario
 
-Para los usuarios que hacen del rol de propietario de los datos tenemos los siguientes requisitos funcionales: 
+Para los usuarios que hacen del rol de **propietario de los datos** tenemos los siguientes requisitos funcionales: 
 
 `RF.PD.01:` Configurar proyectos para el mapa de activos de datos
 Los propietarios de los datos podrán configurar proyectos para la creación de un mapa de activos de datos relacionado con uno o varios procesos de negocio.
@@ -63,15 +68,15 @@ Los propietarios de los datos podrán dar por finalizados los proyectos una vez 
 Mapeado PD:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.PD.01  |  CDU1   | 4             | 3             | Configurar proyectos para el mapa de activos de datos |
-| RF.PD.02  |  CDU4   | 3             | 4             | Seleccionar colaboradores para el proyecto         |
-| RF.PD.03  |CDU5, CDU3| 5             | 5             | Identificar, clasificar y categorizar los datos    |
-| RF.PD.04  |  CDU6   | 4             | 6             | Seleccionar orígenes de datos                     |
-| RF.PD.05  |CDU7, CDU9| 3             | 7             | Aprobar o rechazar flujos de trabajo              |
-| RF.PD.06  |  CDU2   | 2             | 8             | Asignar tareas mediante sistema de ticketing      |
-| RF.PD.07  |  CDU12  | 5             | 9             | Finalizar proyectos                               |
+| RF.PD.01  |  CDU1   | 1             |              | Configurar proyectos para el mapa de activos de datos |
+| RF.PD.02  |  CDU4   | 2             |              | Seleccionar colaboradores para el proyecto         |
+| RF.PD.03  |CDU5, CDU3| 3            |              | Identificar, clasificar y categorizar los datos    |
+| RF.PD.04  |  CDU6   | 2             |              | Seleccionar orígenes de datos                     |
+| RF.PD.05  |  CDU9   | 4             |              | Aprobar o rechazar flujos de trabajo              |
+| RF.PD.06  |  CDU13  | 3             |              | Asignar tareas mediante el sistema de ticketing   |
+| RF.PD.07  |  CDU12  | 5             |              | Finalizar proyectos                               |
 
-Para los usuarios que hacen del rol de implicados en los datos tenemos los siguientes requisitos funcionales:
+Para los usuarios que hacen del rol de **implicados en los datos** tenemos los siguientes requisitos funcionales:
 
 `RF.ID.01:` Proponer datos al mapa de datos
 Los implicados en los datos podrán proponer datos para ser incorporados al mapa de datos.
@@ -85,11 +90,11 @@ Los implicados en los datos podrán solicitar informes sobre la calidad de los d
 Mapeado ID: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.ID.01  |  CDU1   | 4             | 3             | Proponer datos al mapa de datos                   |
-| RF.ID.02  |  CDU8   | 5             | 4             | Proponer metadatos para los datos identificados   |
-| RF.ID.03  |CDU9, CDU10| 3             | 5             | Solicitar informes de calidad del dato            |
+| RF.ID.01  |  CDU1   | 1             |               | Proponer datos al mapa de datos                   |
+| RF.ID.02  |  CDU8   | 1             |               | Proponer metadatos para los datos identificados   |
+| RF.ID.03  |CDU9, CDU14| 2           |               | Solicitar informes de calidad del dato            |
 
-Para los usuarios que hacen del rol de gestores de seguridad tenemos los siguientes requisitos funcionales:
+Para los usuarios que hacen del rol de **gestores de seguridad** tenemos los siguientes requisitos funcionales:
 
 `RF.GS.01:` Administrar permisos de acceso
 Los gestores de seguridad podrán administrar los permisos de acceso a los distintos tipos de usuario (implicados, gestores, etc.) para que puedan acceder a los recursos gestionados por la herramienta.
@@ -99,7 +104,7 @@ Mapeado GS:
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.GS.01  |  CDU7   | 4             | 3             | Administrar permisos de acceso a los distintos tipos de usuario |
 
-Para los usuarios que hacen del rol de gestores de calidad de datos tenemos los siguientes requisitos funcionales:
+Para los usuarios que hacen del rol de **gestores de calidad** de datos tenemos los siguientes requisitos funcionales:
 
 `RF.GC.01:` Realizar mediciones de calidad de datos
 Los gestores de calidad de datos podrán realizar mediciones de calidad sobre los mapas de activos de datos.
@@ -113,19 +118,23 @@ Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los 
 Mapeado GC:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GC.01  |CDU11,CDU1| 4             | 3             | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.02  |CDU1,CDU10| 5             | 4             | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.03  |  CDU9   | 3             | 5             | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
+| RF.GC.01  |CDU1,CDU14| 3             |               | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.02  |CDU1,CDU14| 4             |               | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.03  |  CDU9   | 5             |               | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
 
-Para los usuarios que hacen del rol de usuarios de metadatos tenemos los siguientes requisitos funcionales:
+Para los usuarios que hacen del rol de **usuarios de metadatos** tenemos los siguientes requisitos funcionales:
 
 `RF.UM.01:` Acceder a los metadatos
 Los usuarios de metadatos podrán acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad que pueden tener.
 
+`RF.UM.02:` Acceder a la base de datos
+Para ver los diferentes tipos de activos, los usuarios de los metadatos podrán acceder a la base de datos para ver los datos. 
+
 Mapeado UM: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.UM.01  |CDU9,CDU7| 4             | 3             | Acceder a los metadatos y a los distintos tipos de activos considerando las restricciones de seguridad |
+| RF.UM.01  |CDU9,CDU7| 5             |               | Acceder a los metadatos considerando las restricciones de seguridad |
+| RF.UM.02 | CDU10    | 4             |               | Acceder a la base de datos considerando las restricciones de seguridad|
 
 ## 2.2. Definición de los casos de uso 
 | **CDU** | **Definición**                                                                                                      |
@@ -142,3 +151,5 @@ Mapeado UM:
 | CDU10   | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorios |
 | CDU11   | Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico                     |
 | CDU12   | Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato   |
+| CDU13  | Asignar tareas mediante un sistema online | 
+| CDU14  | Comprobar la calidad del dato mediante pruebas y evaluaciones | 

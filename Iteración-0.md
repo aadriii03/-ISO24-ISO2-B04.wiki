@@ -75,7 +75,7 @@ Mapeado PD:
 | RF.PD.04  |  CDU6   | 2             |              | Seleccionar orígenes de datos                     |
 | RF.PD.05  |  CDU9   | 4             |              | Aprobar o rechazar flujos de trabajo              |
 | RF.PD.06  |  CDU13  | 3             |              | Asignar tareas mediante el sistema de ticketing   |
-| RF.PD.07  |  CDU12  | 5             |              | Finalizar proyectos                               |
+| RF.PD.07  |  CDU12  | 7             |              | Finalizar proyectos                               |
 
 Para los usuarios que hacen del rol de **implicados en los datos** tenemos los siguientes requisitos funcionales:
 
@@ -119,23 +119,19 @@ Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los 
 Mapeado GC:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GC.01  |CDU1,CDU14| 3             |               | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.02  |CDU1,CDU14| 4             |               | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.03  |  CDU9   | 5             |               | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
+| RF.GC.01  |CDU1,CDU14| 4             |               | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.02  |CDU1,CDU14| 5             |               | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.03  |  CDU9   | 6             |               | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
 
 Para los usuarios que hacen del rol de **usuarios de metadatos** tenemos los siguientes requisitos funcionales:
 
 `RF.UM.01:` Acceder a los metadatos
 Los usuarios de metadatos podrán acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad que pueden tener.
 
-`RF.UM.02:` Acceder a la base de datos
-Para ver los diferentes tipos de activos, los usuarios de los metadatos podrán acceder a la base de datos para ver los datos. 
-
 Mapeado UM: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.UM.01  |CDU9,CDU7| 5             |               | Acceder a los metadatos considerando las restricciones de seguridad |
-| RF.UM.02 | CDU10    | 4             |               | Acceder a la base de datos considerando las restricciones de seguridad|
+| RF.UM.01  |CDU9,CDU7| 5             |               | Acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad |
 
 ## 2.2. Definición de los casos de uso 
 | **CDU** | **Definición**                                                                                                      |

@@ -38,6 +38,7 @@ En la descripción del sistema Metadata Management & Explorer se identifican dis
 **Casos de Uso que definen la línea base**
 CDU 1: Elaborar un mapa de activos de datos de la organización
 CDU 3: Identificar y documentar los requisitos de los datos
+CDU 4: Identificar quién está implicado en los proyectos de los datos                                                     
 
 
 ## 2.1. Explicación de los requisitos para cada usuario
@@ -140,7 +141,7 @@ Mapeado UM:
 | **CDU** | **Definición**                                                                                                      |
 |---------|---------------------------------------------------------------------------------------------------------------------|
 | CDU1    | Elaborar un mapa de activos de datos de la organización                                                            |
-| CDU2    | Documentar los procesos de negocio en los que se usan esos datos                                                  |
+| CDU2    | Documentar los procesos de negocio en los que se usan esos datos                                                   |
 | CDU3    | Identificar y documentar los requisitos de datos                                                                   |
 | CDU4    | Identificar quién está implicado en los proyectos de los datos                                                     |
 | CDU5    | Clasificar los datos en categorías tales como confidenciales, no confidenciales, etc.                              |
@@ -151,5 +152,5 @@ Mapeado UM:
 | CDU10   | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorios |
 | CDU11   | Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico                     |
 | CDU12   | Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato   |
-| CDU13  | Asignar tareas mediante un sistema online | 
-| CDU14  | Comprobar la calidad del dato mediante pruebas y evaluaciones | 
+| CDU13   | Asignar tareas mediante un sistema online | 
+| CDU14   | Comprobar la calidad del dato mediante pruebas y evaluaciones | 

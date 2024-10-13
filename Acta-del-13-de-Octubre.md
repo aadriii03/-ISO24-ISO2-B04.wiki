@@ -7,8 +7,9 @@ Diego González Pérez-Serrano
 Jerónimo de la Cruz de Juan
 
 ## Temas tratados
-* Hablar sobre la reunión para hablar de la agenda del proyecto
-* Requisitos vistos en grupo
+* Se ha organizado una reunión el lunes 14 a las 10h para repartir las tareas y en función de la planificación elaborar una agenda.
+* Se ha comentado en grupo los actores, los casos de uso y los requisitos, incluyendo los casos de uso añadidos.
+* Se han comentado ideas de cómo podría ser la agenda.
 
 ## Problemas encontrados
 * Hacer agenda cuanto antes

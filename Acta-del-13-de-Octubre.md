@@ -7,6 +7,7 @@ Diego González Pérez-Serrano
 Jerónimo de la Cruz de Juan
 
 ## Temas tratados
+* Hablar sobre la reunión para hablar de la agenda
 * 
 
 ## Problemas encontrados

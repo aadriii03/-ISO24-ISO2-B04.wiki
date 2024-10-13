@@ -10,6 +10,7 @@ Jerónimo de la Cruz de Juan
 * Se ha organizado una reunión el lunes 14 a las 10h para repartir las tareas y en función de la planificación elaborar una agenda.
 * Se ha comentado en grupo los actores, los casos de uso y los requisitos, incluyendo los casos de uso añadidos.
 * Se han comentado ideas de cómo podría ser la agenda.
+* Diego y Víctor han comentado los avances en Maven.
 
 ## Problemas encontrados
 * Hacer agenda cuanto antes

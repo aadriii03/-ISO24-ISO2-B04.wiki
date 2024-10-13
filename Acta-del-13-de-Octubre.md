@@ -14,5 +14,6 @@ Jerónimo de la Cruz de Juan
 
 ## Problemas encontrados
 * Hacer agenda cuanto antes
+* Actualizar el entorno Eclipse para el uso nativo de Maven
 
 **Día y hora de la reunión:** 13 de Octubre a las 20:00h

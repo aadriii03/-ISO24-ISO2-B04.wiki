@@ -174,7 +174,7 @@ Mapeado UM:
 
 | Iteración | GF  | RF                               | CDU                    | Definición                                     | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----|----------------------------------|------------------------|------------------------------------------------|------------|----------|--------|----------------|---------|
-| It1       | GF1 | RF.ID.01,RF.PD.01, RF.PD.09, RF.ID.02    | CDU1, CDU8, CDU11     | Elaborar un mapa de activos y crear metadatos |            |          |        |                |         |
+| It1       | GF1 | RF.ID.01,RF.PD.01, RF.PD.09, RF.ID.02    | CDU1, CDU8, CDU11     | Elaborar un mapa de activos y crear metadatos |  3 | 6 | 7 | 12            | 3 |
 | It2       | GF2 | RF.ID.04, RF.PD.02, RF.PD.04              | CDU4, CDU6, CDU10     | Definir dominios y descubrir datos            |            |          |        |                |         |
 | It3       | GF3 | RF.PD.03, RF.PD.06, RF.PD.08 | CDU5, CDU3, CDU13, CDU2 | Clasificar, identificar requisitos y documentar procesos |            |          |        |                |         |
 | It4       | GF4 | RF.GS.01, RF.UM.01 | CDU7                   | Gestionar permisos de acceso                  |            |          |        |                |         |

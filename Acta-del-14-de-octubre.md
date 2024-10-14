@@ -9,6 +9,7 @@ Jerónimo de la Cruz de Juan
 ## Temas tratados
 * Se ha añadido un apartado en la wiki de autoevaluación y experiencia
 * Se ha comentado que se harán grupos funcionales con los casos de uso
+* Se han identificado los casos de uso que definen la línea base de la arquitectura
 
 ## Problemas encontrados
 * 

@@ -69,6 +69,9 @@ Los propietarios de los datos podrán dar por finalizados los proyectos una vez 
 `RF.PD.08:` Documentar procesos  
 Documentar los procesos de negocio en los que se usa esos datos.
 
+`RF.PD.09:` Describir datos mediante los metadatos en 3 niveles
+Describir datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico.
+
 Mapeado PD:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
@@ -80,6 +83,8 @@ Mapeado PD:
 | RF.PD.06  |  CDU13  | 3             |              | Asignar tareas mediante el sistema de ticketing   |
 | RF.PD.07  |  CDU12  | 8             |              | Finalizar proyectos                               |
 | RF.PD.08  |  CDU2   | 3             |              | Documentar procesos de negocio                    |
+| RF.PD.09  |  CDU11  | 1             |              | Describir datos mediante los metadatos en 3 niveles|     
+
 
 Para los usuarios que hacen del rol de **implicados en los datos** tenemos los siguientes requisitos funcionales:
 
@@ -92,12 +97,16 @@ Los implicados en los datos podrán proponer metadatos para los datos identifica
 `RF.ID.03:` Solicitar informes de calidad del dato
 Los implicados en los datos podrán solicitar informes sobre la calidad de los datos.
 
+`RF.ID.04:` Descubrir datos de la base de datos
+Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorios 
+
 Mapeado ID: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.ID.01  |  CDU1   | 1             |               | Proponer datos al mapa de datos                   |
 | RF.ID.02  |  CDU8   | 1             |               | Proponer metadatos para los datos identificados   |
 | RF.ID.03  |CDU9, CDU14| 2           |               | Solicitar informes de calidad del dato            |
+| RF.ID.04  |CDU10    | 2             |               | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorio|
 
 Para los usuarios que hacen del rol de **gestores de seguridad** tenemos los siguientes requisitos funcionales:
 

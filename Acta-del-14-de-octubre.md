@@ -11,6 +11,7 @@ Jerónimo de la Cruz de Juan
 * Se ha comentado que se harán grupos funcionales con los casos de uso
 * Se han identificado los casos de uso que definen la línea base de la arquitectura
 * Corrección de las prioridades
+* Se ha añadido un requisito al propietario de los datos
 
 ## Problemas encontrados
 * 

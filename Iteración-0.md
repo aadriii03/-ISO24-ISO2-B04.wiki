@@ -174,12 +174,13 @@ Mapeado UM:
 
 | Iteración | GF  | RF                               | CDU                    | Definición                                     | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----|----------------------------------|------------------------|------------------------------------------------|------------|----------|--------|----------------|---------|
-| It1       | GF1 | RF.ID.01, RF.PD.09, RF.ID.02    | CDU1, CDU8, CDU11     | Elaborar un mapa de activos, crear nuevos metadatos y describir los datos mediante los metadatos en 3 niveles |            |          |        |                |         |
-| It2       | GF2 | RF.ID.04, RF.PD.04              | CDU4, CDU6, CDU10     | Implicados, definir dominios y descubrir datos de la base de datos |            |          |        |                |         |
-| It3       | GF3 | RF.PD.03, RF.PD.08, RF.GC.01     | CDU5, CDU3, CDU13, CDU2 | Clasificar, identificar y documentar requisitos, asignar tareas, documentar los procesos de negocio |            |          |        |                |         |
-| It4       | GF4 | RF.GS.01                        | CDU7                   | Permitir compartir y gestionar los permisos |            |          |        |                |         |
-| It5       | GF5 | RF.GC.01, RF.GC.02, RF.GC.03     | CDU14                  | Comprobar la calidad del dato mediante pruebas y evaluaciones |            |          |        |                |         |
-| It6       | GF6 | RF.PD.05                        | CDU9                   | Disponer de un sistema de solicitud, alertas y aviso |            |          |        |                |         |
-| It7       | GF7 | RF.PD.06, RF.PD.07              | CDU12                  | Describir el ciclo de vida del dato en los sistemas de información de la organización |            |          |        |                |         |
+| It1       | GF1 | RF.ID.01, RF.PD.09, RF.ID.02    | CDU1, CDU8, CDU11     | Elaborar un mapa de activos y crear metadatos |            |          |        |                |         |
+| It2       | GF2 | RF.ID.04, RF.PD.04              | CDU4, CDU6, CDU10     | Definir dominios y descubrir datos            |            |          |        |                |         |
+| It3       | GF3 | RF.PD.03, RF.PD.08, RF.GC.01     | CDU5, CDU3, CDU13, CDU2 | Clasificar, identificar requisitos y documentar procesos |            |          |        |                |         |
+| It4       | GF4 | RF.GS.01                        | CDU7                   | Gestionar permisos de acceso                  |            |          |        |                |         |
+| It5       | GF5 | RF.GC.01, RF.GC.02, RF.GC.03     | CDU14                  | Evaluar la calidad del dato                   |            |          |        |                |         |
+| It6       | GF6 | RF.PD.05                        | CDU9                   | Sistema de solicitudes y alertas             |            |          |        |                |         |
+| It7       | GF7 | RF.PD.06, RF.PD.07              | CDU12                  | Describir el ciclo de vida del dato          |            |          |        |                |         |
+
 
 

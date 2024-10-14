@@ -116,7 +116,7 @@ Los gestores de seguridad podrán administrar los permisos de acceso a los disti
 Mapeado GS:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GS.01  |  CDU7   | 3             |               | Administrar permisos de acceso a los distintos tipos de usuario |
+| RF.GS.01  |  CDU7   | 4             |               | Administrar permisos de acceso a los distintos tipos de usuario |
 
 Para los usuarios que hacen del rol de **gestores de calidad** de datos tenemos los siguientes requisitos funcionales:
 

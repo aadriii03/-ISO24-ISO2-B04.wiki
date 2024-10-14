@@ -81,7 +81,7 @@ Mapeado PD:
 | RF.PD.04  |  CDU6   | 2             |              | Seleccionar orígenes de datos                     |
 | RF.PD.05  |  CDU9   | 4             |              | Aprobar o rechazar flujos de trabajo              |
 | RF.PD.06  |  CDU13  | 3             |              | Asignar tareas mediante el sistema de ticketing   |
-| RF.PD.07  |  CDU12  | 8             |              | Finalizar proyectos                               |
+| RF.PD.07  |  CDU12  | 7             |              | Finalizar proyectos                               |
 | RF.PD.08  |  CDU2   | 3             |              | Documentar procesos de negocio                    |
 | RF.PD.09  |  CDU11  | 1             |              | Describir datos mediante los metadatos en 3 niveles|     
 
@@ -105,8 +105,8 @@ Mapeado ID:
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.ID.01  |  CDU1   | 1             |               | Proponer datos al mapa de datos                   |
 | RF.ID.02  |  CDU8   | 1             |               | Proponer metadatos para los datos identificados   |
-| RF.ID.03  |CDU9, CDU14| 2           |               | Solicitar informes de calidad del dato            |
-| RF.ID.04  |CDU10    | 2             |               | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorio|
+| RF.ID.03  |  CDU9   | 6             |               | Solicitar informes de calidad del dato            |
+| RF.ID.04  |  CDU10  | 2             |               | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorio|
 
 Para los usuarios que hacen del rol de **gestores de seguridad** tenemos los siguientes requisitos funcionales:
 
@@ -133,8 +133,8 @@ Mapeado GC:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
 | RF.GC.01  |CDU14    | 5             |               | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.02  |CDU14    | 6             |               | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.03  |  CDU9   | 7             |               | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
+| RF.GC.02  |CDU14    | 5             |               | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.03  |  CDU9   | 6             |               | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
 
 Para los usuarios que hacen del rol de **usuarios de metadatos** tenemos los siguientes requisitos funcionales:
 

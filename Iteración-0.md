@@ -157,3 +157,26 @@ Mapeado UM:
 | CDU12   | Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato   |
 | CDU13   | Asignar tareas mediante un sistema online | 
 | CDU14   | Comprobar la calidad del dato mediante pruebas y evaluaciones | 
+
+## Consideraciones importantes
+
+## Grupos funcionales (GF)
+| GF  | CDU                   | Definición                                               |
+|-----|-----------------------|---------------------------------------------------------|
+| GF1 | CDU1, CDU8, CDU11     | Elaborar un mapa de activos, Ccrear nuevos metadatos y describir los datos mediante los metadatos en 3 niveles |                                  | GF2 | CDU4, CDU6, CDU10     | Implicados, definir dominios y desubrir datos de la base de datos |
+| GF3 | CDU5, CDU3, CDU13, CDU2 | Clasificar,identificar y documentar requisitos, asignar tarear, documentar los procesos de negocio |
+| GF4 | CDU7                  | Permitir compartir y gestionar los permisos |
+| GF5 | CDU14                 | Comprobar la calidad del dato mediante pruebas y evaluaciones |
+| GF6 | CDU9                  | Disponer de un sistema de solicitud, alertas y aviso |
+| GF7 | CDU12                 | Describir el ciclo de vida del dato en los sistemas de información de la organización |
+
+# Estimaciones de tiempo
+
+| Iteración | GF  | Rf                    | CDU          | Definición                                     | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|-----------|-----|-----------------------|--------------|------------------------------------------------|------------|----------|--------|----------------|---------|
+| It1       | |       |       |                              |            |          |        |                |         |
+| It2       | |       |      |                                    |            |          |        |                |         |
+| It3       | |      |     |                              |            |          |        |                |         |
+| It4       | |     |     |                           |            |          |        |                |         |
+| It5       | | |  |                 |            |          |        |                |         |
+| It6       | |  |  |                      |            |          |        |                |         |

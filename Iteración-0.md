@@ -75,7 +75,7 @@ Mapeado PD:
 | RF.PD.04  |  CDU6   | 2             |              | Seleccionar orígenes de datos                     |
 | RF.PD.05  |  CDU9   | 4             |              | Aprobar o rechazar flujos de trabajo              |
 | RF.PD.06  |  CDU13  | 3             |              | Asignar tareas mediante el sistema de ticketing   |
-| RF.PD.07  |  CDU12  | 7             |              | Finalizar proyectos                               |
+| RF.PD.07  |  CDU12  | 8             |              | Finalizar proyectos                               |
 
 Para los usuarios que hacen del rol de **implicados en los datos** tenemos los siguientes requisitos funcionales:
 
@@ -103,7 +103,7 @@ Los gestores de seguridad podrán administrar los permisos de acceso a los disti
 Mapeado GS:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GS.01  |  CDU7   | 4             | 3             | Administrar permisos de acceso a los distintos tipos de usuario |
+| RF.GS.01  |  CDU7   | 3             |               | Administrar permisos de acceso a los distintos tipos de usuario |
 
 Para los usuarios que hacen del rol de **gestores de calidad** de datos tenemos los siguientes requisitos funcionales:
 
@@ -119,9 +119,9 @@ Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los 
 Mapeado GC:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GC.01  |CDU14| 4             |               | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.02  |CDU14| 5             |               | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.03  |  CDU9   | 6             |               | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
+| RF.GC.01  |CDU14    | 5             |               | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.02  |CDU14    | 6             |               | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.03  |  CDU9   | 7             |               | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
 
 Para los usuarios que hacen del rol de **usuarios de metadatos** tenemos los siguientes requisitos funcionales:
 
@@ -131,7 +131,7 @@ Los usuarios de metadatos podrán acceder a los metadatos y a los distintos tipo
 Mapeado UM: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.UM.01  |CDU9,CDU7| 5             |               | Acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad |
+| RF.UM.01  |CDU7     | 4             |               | Acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad |
 
 ## 2.2. Definición de los casos de uso 
 | **CDU** | **Definición**                                                                                                      |

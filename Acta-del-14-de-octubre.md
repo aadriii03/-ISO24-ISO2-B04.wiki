@@ -7,7 +7,7 @@ Diego González Pérez-Serrano
 Jerónimo de la Cruz de Juan
 
 ## Temas tratados
-* 
+* Se ha añadido un apartado en la wiki de autoevaluación y experiencia
 
 ## Problemas encontrados
 * 

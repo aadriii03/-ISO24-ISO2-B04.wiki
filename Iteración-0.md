@@ -66,6 +66,9 @@ Los propietarios de los datos podrán asignar tareas a los implicados del proyec
 `RF.PD.07:` Finalizar proyectos
 Los propietarios de los datos podrán dar por finalizados los proyectos una vez completadas todas las tareas y flujos de trabajo.
 
+`RF.PD.08:` Documentar procesos  
+Documentar los procesos de negocio en los que se usa esos datos.
+
 Mapeado PD:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
@@ -76,6 +79,7 @@ Mapeado PD:
 | RF.PD.05  |  CDU9   | 4             |              | Aprobar o rechazar flujos de trabajo              |
 | RF.PD.06  |  CDU13  | 3             |              | Asignar tareas mediante el sistema de ticketing   |
 | RF.PD.07  |  CDU12  | 8             |              | Finalizar proyectos                               |
+| RF.PD.08  |  CDU2   | 3             |              | Documentar procesos de negocio                    |
 
 Para los usuarios que hacen del rol de **implicados en los datos** tenemos los siguientes requisitos funcionales:
 

@@ -12,8 +12,9 @@ Jerónimo de la Cruz de Juan
 * Se han identificado los casos de uso que definen la línea base de la arquitectura
 * Corrección de las prioridades
 * Se ha añadido un requisito al propietario de los datos y los implicados en los datos
+* Se ha elaborado la agenda en la que se detalla la distribución de horas
 
 ## Problemas encontrados
-* 
+* Se tiene que completar el calendario cuanto antes
 
 **Día y hora de la reunión:** 14 de Octubre a las 10:30h

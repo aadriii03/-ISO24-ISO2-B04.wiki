@@ -70,3 +70,27 @@ Jerónimo de la Cruz de Juan
 * Se tiene que completar el calendario cuanto antes
 
 **Día y hora de la reunión:** 14 de Octubre a las 10:30h
+
+
+
+## REUNIÓN 21 DE OCTUBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Se ha empezado a completar el calendario
+* Se ha realizado un ajuste de horas de las tareas 
+
+**Tareas futuras**
+* Terminar el calendario
+
+**Problemas encontrados**
+* Problemas en el ajuste de horas debido a la complejidad del enunciado, es dificil de tratar como un caso real
+
+**Día y hora de la reunión:** 21 de Octubre a las 22:00h

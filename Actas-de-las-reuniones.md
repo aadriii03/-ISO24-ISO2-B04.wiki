@@ -89,6 +89,7 @@ Jerónimo de la Cruz de Juan
 
 **Tareas futuras**
 * Terminar el calendario
+* Comenzar iteración 1
 
 **Problemas encontrados**
 * Problemas en el ajuste de horas debido a la complejidad del enunciado, es dificil de tratar como un caso real

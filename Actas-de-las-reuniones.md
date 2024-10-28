@@ -95,3 +95,27 @@ Jerónimo de la Cruz de Juan
 * Problemas en el ajuste de horas debido a la complejidad del enunciado, es dificil de tratar como un caso real
 
 **Día y hora de la reunión:** 21 de Octubre a las 22:00h
+
+
+
+## REUNIÓN 28 DE OCTUBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Se ha revisado la corrección en la planificación
+* Fase de requisitos de la iteración 1
+* Se han comentado los roles de cada uno y la importancia de ser estrictos con la planificación
+* Se han hecho modificaciones todos los sitios de los tiempos para cada iteración
+
+
+**Tareas futuras**
+* Continuar iteración: fase de análisis
+
+**Día y hora de la reunión:** 28 de Octubre a las 11:00h

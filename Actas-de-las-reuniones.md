@@ -119,3 +119,30 @@ Jerónimo de la Cruz de Juan
 * Continuar iteración: fase de análisis
 
 **Día y hora de la reunión:** 28 de Octubre a las 11:00h
+
+
+
+## REUNIÓN 4 DE NOVIEMBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Se ha revisado y comentado lo realizado en la iteración 1.
+* Ha comenzado la iteración 2.
+* Se ha comentado las tareas solapadas que se abordarán durante la semana (iteraciones 2, 3, 4, 5 y 6).
+* Se requerirá prestar mucha atención a la planificación, pues nos encontramos en una semana clave.
+* Se ha comentado cómo se deben hacer los pull request durante las fases de cada iteración.
+
+
+**Tareas futuras**
+* Acabar iteración 2.
+* Empezar y acabar iteraciones 3, 4 y 5.
+* Empezar iteración 6.
+
+**Día y hora de la reunión:** 4 de Noviembre a las 11:00h

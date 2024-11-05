@@ -141,8 +141,7 @@ Jerónimo de la Cruz de Juan
 
 
 **Tareas futuras**
-* Acabar iteración 2.
-* Empezar y acabar iteraciones 3, 4 y 5.
-* Empezar iteración 6.
+* Empezar iteración 3.
+* Finalizar iteración 2.
 
 **Día y hora de la reunión:** 4 de Noviembre a las 11:00h

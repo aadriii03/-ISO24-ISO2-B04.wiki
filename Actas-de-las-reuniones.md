@@ -139,9 +139,40 @@ Jerónimo de la Cruz de Juan
 * Se requerirá prestar mucha atención a la planificación, pues nos encontramos en una semana clave.
 * Se ha comentado cómo se deben hacer los pull request durante las fases de cada iteración.
 
-
 **Tareas futuras**
 * Empezar iteración 3.
 * Finalizar iteración 2.
 
 **Día y hora de la reunión:** 4 de Noviembre a las 11:00h
+
+
+
+
+## REUNIÓN 10 DE NOVIEMBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Discusión sobre las iteraciones previas y lo restante en el proyecto.
+* Tabla del versionado e introducir los commits correspondiente de todo el proyecto. 
+* Se han propuesto soluciones a los problemas encontados, pero deberán estudiarse detenidamente.
+
+**Punto de control**
+* Se ha preguntado por la fase de pruebas de la iteración y debido a imprevistos temporales se subirá a primera hora de la próxima jornada laboral.
+
+**Problemas encontrados**
+* El repositorio remoto debería ser un proyecto Maven en lugar del proyecto que tenemos actualmente. Esto involucra a la parte de implementación que deberían ser clases java. 
+
+**Tareas futuras**
+* Tabla de versionado 
+* Aspectos de calidad e impacto en el proyecto en un nuevo apartado de la wiki. 
+* Terminar las iteraciones con el arreglo en implementación.
+* Rellenar la wiki con las iteraciones.
+
+**Día y hora de la reunión:** 10 de Noviembre a las 19:30h

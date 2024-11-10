@@ -164,7 +164,7 @@ Jerónimo de la Cruz de Juan
 * Se han propuesto soluciones a los problemas encontados, pero deberán estudiarse detenidamente.
 
 **Punto de control**
-* Se ha preguntado por la fase de pruebas de la iteración y debido a imprevistos temporales se subirá a primera hora de la próxima jornada laboral.
+* Se ha preguntado por la fase de pruebas de la iteración 5 y debido a imprevistos temporales se subirá a primera hora de la próxima jornada laboral.
 
 **Problemas encontrados**
 * El repositorio remoto debería ser un proyecto Maven en lugar del proyecto que tenemos actualmente. Esto involucra a la parte de implementación que deberían ser clases java. 

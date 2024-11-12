@@ -182,5 +182,8 @@ Mapeado UM:
 | It6 | GF6 | RF.GC.03 | CDU9 | Sistema de solicitudes y alertas      | 3 | 3 | 4 | 5 | 2 |
 | It7 | GF7 | RF.PD.07 | CDU12 | Describir el ciclo de vida del dato  | 3 | 3 | 4 | 5 | 3 |
 
+# Planificación
+![image](https://github.com/user-attachments/assets/e442f577-ac29-49ac-bd7c-3303fc53b5f4)
+
 
 

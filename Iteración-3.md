@@ -65,4 +65,5 @@ Resultado:
 Creación de documentación detallada que relacione los conjuntos de datos con los procesos de negocio que los utilizan, mostrando su propósito y cómo contribuyen a los objetivos de la organización.
 Descripción de los flujos de datos dentro de cada proceso de negocio, permitiendo entender cómo se utilizan los datos en el contexto organizacional.
 Facilitar el acceso a esta documentación para que los equipos de negocio y tecnología tengan una referencia clara del papel de cada conjunto de datos en los procesos y puedan tomar decisiones informadas.
+
 Estos resultados mejoran la organización, la seguridad y el aprovechamiento de los datos, y además ayudan a alinear el uso de datos con los procesos y objetivos organizacionales.

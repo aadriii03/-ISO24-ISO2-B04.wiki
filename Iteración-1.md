@@ -1,5 +1,6 @@
 # Requisitos de la iteración
 Requisitos de la iteración: 
+
 `RF.PD.01:` Configurar proyectos para el mapa de activos de datos. Los propietarios de los datos podrán configurar proyectos para la creación de un mapa de activos de datos relacionado con uno o varios procesos de negocio.
 
 `RF.PD.09:` Describir datos mediante los metadatos en 3 niveles. Describir datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico.

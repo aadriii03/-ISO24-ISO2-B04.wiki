@@ -168,6 +168,7 @@ Jerónimo de la Cruz de Juan
 
 **Problemas encontrados**
 * El repositorio remoto debería ser un proyecto Maven en lugar del proyecto que tenemos actualmente. Esto involucra a la parte de implementación que deberían ser clases java. 
+* En la parte de analisis deberian ir los diagramas de caso de uso y de analisis, mientras que en la parte de implementacion los diagramas de clases para generar el codigo desde visual paradigm.
 
 **Tareas futuras**
 * Tabla de versionado 

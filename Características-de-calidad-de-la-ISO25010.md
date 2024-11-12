@@ -4,3 +4,6 @@ La calidad es un aspecto muy importante para cualquier proyecto software, ya que
 Con respecto a la adecuación funcional, prestaremos especial atención a la corrección funcional, la cuál se centra en que cada función implementada cumple exactamente con el propósito esperado. Si la corrección funcional es alta, el software se moldea las necesidades del usuario sin errores de funcionamiento. Esto hará que cliente esté satisfecho y ahorrará tener que repetir el trabajo, lo que disminuye tiempo y costos a largo plazo. 
 
 ### FIABILIDAD
+En lo que se refiere a fiabilidad, destacaremos la disponibilidad, que se encarga de que el usuario pueda operar y acceder al sistema cuando lo necesite, con la menor cantidad de interrupciones posibles. Una alta disponibilidad hace que crezca la confianza del usuario en el sistema. Por otro lado, una baja disponibilidad puede llevar a que el cliente no quede satisfecho y afectar la reputación del software.
+
+### COMPATIBILIDAD

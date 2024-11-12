@@ -1,1 +1,6 @@
 La calidad es un aspecto muy importante para cualquier proyecto software, ya que es la adecuación del proyecto al uso (Fitness for use), es decir, determinará si el producto final cumple con las expectativas del usuario y si cuenta con seguridad y eficiencia. En el caso de nuestro proyecto, hemos tomado como referencia la norma la ISO 25010. A continuación, expondremos 5 características relacionadas con la calidad y el impacto que podrían tener en este proyecto.
+
+### ADECUACIÓN FUNCIONAL
+Con respecto a la adecuación funcional, prestaremos especial atención a la corrección funcional, la cuál se centra en que cada función implementada cumple exactamente con el propósito esperado. Si la corrección funcional es alta, el software se moldea las necesidades del usuario sin errores de funcionamiento. Esto hará que cliente esté satisfecho y ahorrará tener que repetir el trabajo, lo que disminuye tiempo y costos a largo plazo. 
+
+### FIABILIDAD

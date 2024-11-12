@@ -7,3 +7,8 @@ Con respecto a la adecuación funcional, prestaremos especial atención a la cor
 En lo que se refiere a fiabilidad, destacaremos la disponibilidad, que se encarga de que el usuario pueda operar y acceder al sistema cuando lo necesite, con la menor cantidad de interrupciones posibles. Una alta disponibilidad hace que crezca la confianza del usuario en el sistema. Por otro lado, una baja disponibilidad puede llevar a que el cliente no quede satisfecho y afectar la reputación del software.
 
 ### COMPATIBILIDAD
+La compatibilidad en el contexto de coexistencia significa que el software funciona bien en entornos compartidos, en otros sistemas o aplicaciones sin causar interferencias. Un software que coexiste bien con otras aplicaciones se adapta mejor al entorno del usuario, dándole una experiencia fluida. Si no hay coexistencia, podría haber conflictos entre archivos, se consuma una gran cantidad de recursos o incluso afecte a otras aplicaciones.
+
+### SEGURIDAD
+En cuanto a la seguridad, para nuestro proyecto nos enfocaremos en el concepto de integridad, es decir, garantizar que los datos no se modifiquen o corrompan sin autorización. Mantener la integridad de los datos es primordial para transmitir confianza y cumplir con normativas y regulaciones de protección de datos. Los fallos en integridad pueden afectar la credibilidad del software, que los usuarios se vean perjudicados. Es por ello que sería interesante implementar controles de acceso, autenticación y autorizaciones fuertes para este proyecto. 
+

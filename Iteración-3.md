@@ -21,11 +21,11 @@ CDU3: Identificar y documentar los requisitos de datos
 
 CDU5: Clasificar los datos en categorías tales como confidenciales, no confidenciales, etc.
 
-![image](https://github.com/user-attachments/assets/78fad938-75dd-4dc7-8dcb-7d3d7e86ebec)
+![image](https://github.com/user-attachments/assets/0248bcc3-9445-4034-ae80-e464f35134c8)
 
 CDU13: Asignar tareas mediante un sistema online
 
-![image](https://github.com/user-attachments/assets/3933fe04-b3fb-4a9c-84f7-d07f84cdc6b0)
+![image](https://github.com/user-attachments/assets/67fc45a7-3a0d-48b9-adc5-47cb8de47a4f)
 
 # Diseño 
 ## Diagrama de clases

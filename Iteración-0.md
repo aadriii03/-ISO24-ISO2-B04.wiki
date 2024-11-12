@@ -183,7 +183,11 @@ Mapeado UM:
 | It7 | GF7 | RF.PD.07 | CDU12 | Describir el ciclo de vida del dato  | 3 | 3 | 4 | 5 | 3 |
 
 # Planificación
+En primer lugar organizamos las etapas que tendría cada una de las iteraciones del proyecto en este caso 7 siguiendo como referencia el Proceso Unificado de Desarollo (PUD). Una vez organizadas pasamos a realizar unas estimaciones de tiempo y como tenemos 2 especialistas para cada tarea decidimos realizar solapamiento entre las actividades teniendo en cuenta que no contradiga el PUD. Como resultado obtuvimos la duración del proyecto teniendo en cuenta la iteración 0 (planificación) y una iteración final (integración) la siguiente tabla con la duración y coste del proyecto. 
 ![image](https://github.com/user-attachments/assets/e442f577-ac29-49ac-bd7c-3303fc53b5f4)
 
+Una vez sabíamos la duración del proyecto con nuestras estimaciones realizamos un calendario para tener de forma mas visual la duración de cada etapa y de cada iteración, para tener un orden claro de quien trabaja y cuanto tiempo debería hacerlo. El resultado fue el siguiente:
+
+![image](https://github.com/user-attachments/assets/873bbc41-93a4-410b-b1d5-96f6e7e49759)
 
 

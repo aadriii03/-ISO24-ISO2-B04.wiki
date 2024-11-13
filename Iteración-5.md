@@ -14,6 +14,7 @@ CDU14: Comprobar la calidad del dato mediante pruebas y evaluaciones
 
 # Diseño 
 ## Diagrama de clases
+![image](https://github.com/user-attachments/assets/c566f893-0978-4d45-810f-407675d6ce6d)
 
 
 # Implementación

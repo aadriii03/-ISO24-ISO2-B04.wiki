@@ -41,8 +41,62 @@ En lo que se refiere a fiabilidad, destacaremos la **disponibilidad**, que se en
 ### COMPATIBILIDAD
 La compatibilidad en el contexto de **coexistencia** significa que el software funciona bien en entornos compartidos, en otros sistemas o aplicaciones sin causar interferencias. Un software que coexiste bien con otras aplicaciones se adapta mejor al entorno del usuario, dándole una experiencia fluida. Si no hay coexistencia, podría haber conflictos entre archivos, se consuma una gran cantidad de recursos o incluso afecte a otras aplicaciones. Para asegurarnos que nuestro proyecto es coexistente, deberemos probar el software en diferentes sistemas operativos, con distintos navegadores, y con otras aplicaciones para asegurarnos de que no hay conflictos.
 
+`Impacto en la planificación`
+
+**Tareas Adicionales para Análisis de Integración:** La coexistencia con otros sistemas requiere un análisis detallado de las plataformas y tecnologías con las que el nuevo sistema interactuará. Esto implica incluir fases de análisis e integración en el cronograma, para identificar compatibilidades, puntos de conexión y potenciales conflictos que puedan afectar la operatividad conjunta de los sistemas.
+
+**Planificación de Tareas de Mantenimiento y Actualización Conjunta:** Una vez que el sistema esté en funcionamiento, será necesario planificar el mantenimiento y las actualizaciones de manera que no afecten el rendimiento o la compatibilidad con los sistemas preexistentes. En el cronograma, esto se reflejaría como fases adicionales de mantenimiento, las cuales incluirían verificación de compatibilidad tras cada actualización para evitar posibles interrupciones.
+
+`Impacto en el coste`
+
+**Aumento de Costes en Consultoría e Integración:** La integración con otros sistemas puede requerir servicios de consultoría para analizar la infraestructura actual y definir puntos de integración adecuados. Es probable que también se necesite personal con experiencia en integración, lo que aumentaría los costos de personal y el presupuesto total.
+
+**Costes de Herramientas de Integración y Middleware:** Para lograr una integración eficiente, a menudo es necesario implementar herramientas de middleware o soluciones específicas de integración de datos que faciliten la comunicación entre los distintos sistemas. Estas herramientas suelen implicar un costo adicional en licencias y mantenimiento.
+
+**Costos de Soporte y Mantenimiento de Integración:** Mantener una coexistencia estable en el tiempo requiere soporte especializado para monitorear y resolver problemas de compatibilidad que puedan surgir, lo cual implica un gasto adicional en el presupuesto destinado al soporte continuo.
+
+**Costos de Capacitación:** Si los sistemas coexistentes emplean estándares o tecnologías diferentes, es probable que el equipo necesite capacitación para manejar la interoperabilidad entre ellos. Esto añade un costo adicional en el presupuesto de capacitación y asegura que el equipo esté preparado para gestionar cualquier desafío relacionado con la integración.
+
 ### SEGURIDAD
 En cuanto a la seguridad, para nuestro proyecto nos enfocaremos en el concepto de **integridad**, es decir, garantizar que los datos no se modifiquen o corrompan sin autorización. Mantener la integridad de los datos es primordial para transmitir confianza y cumplir con normativas y regulaciones de protección de datos. Los fallos en integridad pueden afectar la credibilidad del software, que los usuarios se vean perjudicados. Es por ello que sería interesante implementar controles de acceso, autenticación y autorizaciones fuertes para este proyecto. 
 
+**Impacto en la planificación**
+
+**Fases Adicionales para Validación de Integridad:** Mantener la integridad de los datos requiere implementar reglas y controles específicos para asegurar la consistencia y precisión de la información. Esto implica añadir tareas en el cronograma para el diseño de controles, validación de datos y mecanismos de auditoría en cada fase de desarrollo, para detectar y prevenir problemas desde el inicio.
+
+**Iteraciones de Pruebas de Integridad:** Además de las pruebas funcionales y de integración, se realizarán pruebas específicas enfocadas en verificar la integridad de los datos. Estas pruebas comprenden la verificación de que los datos no se pierdan ni se corrompan durante operaciones críticas, como transferencias, actualizaciones o migraciones de datos.
+
+**Revisión y Monitoreo Continuo de Integridad:** Para asegurar que el sistema mantenga la integridad de los datos a lo largo del tiempo, será necesario realizar revisiones periódicas y monitoreo constante. Esto podría agregar iteraciones adicionales o fases de revisión en el cronograma, especialmente en fases finales y durante el mantenimiento post-implementación.
+
+**Posibles Retrasos por Correcciones de Integridad:** Asegurar la integridad de los datos puede generar retrasos, ya que puede ser necesario corregir problemas de consistencia detectados durante pruebas o en tiempo real. Si se encuentran fallos importantes, podrían ser necesarios ajustes en la estructura de datos, lo cual afectaría la línea de tiempo del proyecto.
+
+`Impacto en el coste`
+
+**Costes Adicionales de Desarrollo para Implementar Controles de Integridad:** El diseño e implementación de controles de integridad, como restricciones de base de datos (constraints), sistemas de validación y procesos de auditoría, requieren recursos adicionales, lo que incrementa el coste de desarrollo del sistema.
+
+**Costos de Herramientas de Monitoreo y Auditoría:** Para mantener la integridad de los datos, puede ser necesario utilizar herramientas de monitoreo y auditoría que revisen constantemente la consistencia de la información. Estas herramientas suelen tener costes de licencia o suscripción, lo cual impacta el presupuesto.
+
+**Aumento en Costos de Soporte y Mantenimiento:** La integridad debe ser mantenida a lo largo de todo el ciclo de vida del sistema, lo que implica asignar personal de soporte para monitorear y corregir problemas de integridad que puedan surgir, aumentando así el coste de soporte y mantenimiento continuo.
+
+**Costos de Corrección de Datos:** Si durante la implementación o las pruebas se detectan problemas de integridad en los datos actuales o generados por el sistema, puede ser necesario realizar procesos de corrección o migración de datos, lo cual implica un coste adicional en tiempo y recursos para llevar a cabo estas operaciones.
+
 ### MANTENIBILIDAD
 Para asegurarnos que nuestro software sea mantenible, nos centraremos en su **modularidad**, la cuál hace referencia a que el sistema esté organizado en módulos independientes y bien definidos, de esta forma serán modificables sin afectar otras partes del sistema. Si hacemos nuestro diseño de forma modular, permitiremos que los cambios en el software se realicen más eficientemente, ahorrando tiempo y reduciendo el riesgo de dar cabida errores en el sistema. Si la modularidad es baja, se dificultará el mantenimiento e incrementarán el costo y el tiempo de modificaciones.
+
+`Impacto en la planificación`
+
+**Mayor complejidad en el diseño:** La modularidad implica una planificación más detallada para identificar los diferentes módulos del sistema, sus interfaces y cómo interactúan entre sí. Esto puede incrementar el tiempo requerido para las fases de diseño inicial y análisis, ya que se deben considerar todas las interacciones y dependencias entre los módulos desde el principio.
+
+**Desarrollo incremental:** El desarrollo modular sigue generalmente un enfoque incremental, en el que los módulos se construyen y prueban de manera independiente antes de ser integrados. Esto puede alargar la duración de las iteraciones, ya que cada módulo necesita ser probado de forma individual, aunque se puedan completar de forma independiente antes de la integración final.
+
+**Fases adicionales de integración:** Aunque el enfoque modular facilita el trabajo paralelo, la integración de todos los módulos en una versión funcional completa del sistema puede requerir tiempo adicional. Las fases de integración y pruebas de los módulos pueden ser más exhaustivas y prolongadas, lo que aumenta el tiempo total de desarrollo del proyecto.
+
+**Evaluación y gestión de dependencias:** Es esencial gestionar correctamente las dependencias entre los módulos, ya que algunas partes del sistema pueden depender de la finalización de otros módulos. Esto añade complejidad al cronograma, ya que las fases de desarrollo de un módulo pueden verse retrasadas por la necesidad de completar otro módulo primero.
+
+`Impacto en el coste`
+
+**Aumento de los costes de diseño y planificación:** La planificación de la arquitectura modular y la definición de sus interfaces hacen que el proceso de diseño sea más costoso que en un sistema monolítico. Los arquitectos de software deben dedicar más tiempo a garantizar que los módulos sean reutilizables, escalables y fáciles de integrar, lo que incrementa el coste de esta fase.
+
+**Mayor coste de desarrollo:** La programación de sistemas modulares puede requerir un mayor esfuerzo, ya que cada módulo debe ser desarrollado, probado e integrado por separado. Esto puede resultar en un aumento en el número de horas de trabajo, lo que podría llevar a la contratación de personal adicional o especializado, elevando el coste total de desarrollo.
+
+**Costes de mantenimiento y evolución:** Aunque la modularidad facilita el mantenimiento a largo plazo, permitiendo actualizaciones o mejoras de módulos sin afectar el sistema completo, los costes iniciales de diseño, pruebas e integración pueden ser más altos debido a la necesidad de adoptar un enfoque estructurado y exhaustivo. Esto puede incrementar el presupuesto en las primeras fases del proyecto.

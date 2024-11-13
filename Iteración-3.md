@@ -29,6 +29,8 @@ CDU13: Asignar tareas mediante un sistema online
 
 # Diseño 
 ## Diagrama de clases
+![image](https://github.com/user-attachments/assets/5fb58351-d289-468e-8882-4101cf403ed0)
+
 
 
 # Implementación

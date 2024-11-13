@@ -5,23 +5,38 @@ Con respecto a la adecuación funcional, prestaremos especial atención a la **c
 
 `Impacto en la Planificación`
 
-**Incremento de Duración:** Al añadir una fase de corrección funcional, las iteraciones actuales podrían necesitar más tiempo. Esto implicaría agregar horas adicionales para cada miembro del equipo involucrado en la revisión y corrección de funcionalidades. Las fases podrían extenderse, particularmente en las últimas iteraciones, que generalmente son momentos críticos para ajustes y pruebas.
+**Incremento de Duración:** Añadir una fase para asegurar la corrección funcional puede alargar las iteraciones actuales. Esto implica asignar horas adicionales para que el equipo revise y corrija funciones. Especialmente en las últimas iteraciones, las fases de ajuste y prueba suelen ser críticas.
 
-**Nuevas Tareas en el Diagrama de Gantt:** En el diagrama actual, habría que añadir tareas adicionales relacionadas con pruebas y validaciones funcionales. Esto podría alargar el cronograma en varias semanas dependiendo de la complejidad de las correcciones necesarias.
+**Nuevas Tareas en el Diagrama de Gantt:** Para cubrir estas necesidades, habría que añadir tareas adicionales en el diagrama, relacionadas con pruebas y validaciones funcionales, lo que podría extender el cronograma por varias semanas, dependiendo de la complejidad de las correcciones.
 
-**Retrasos Potenciales en Entregas:** Como la corrección funcional implica pruebas y ajustes adicionales, es posible que haya retrasos en la entrega de las fases. Esto podría desbordarse en iteraciones sucesivas, especialmente si los errores o mejoras requieren varios ciclos de revisión.
-Fases Iterativas de Corrección: Si se implementa una política de corrección funcional iterativa, puede ser necesario repetir ciertos procesos, lo cual alarga la duración total del proyecto.
+**Posibles Retrasos en Entregas:** Las pruebas y ajustes adicionales implican posibles retrasos en la entrega de las fases. Esto podría generar desbordes en las iteraciones siguientes, sobre todo si se encuentran errores que requieren varios ciclos de revisión.
 
 `Impacto en el Coste`
 
-**Incremento de Coste Directo:** Cada iteración ya tiene un coste específico asignado. Agregar correcciones funcionales implicaría costos adicionales en forma de horas de trabajo. Suponiendo que cada iteración necesita al menos un 10-20% más de tiempo para realizar correcciones, esto sumaría entre un 10% y 20% adicional al coste total del proyecto, que actualmente es de 19,480 €. Esto podría llevar el presupuesto total a aproximadamente 21,428 € - 23,376 €.
+**Incremento de Coste Directo:** Las correcciones funcionales aumentan el tiempo de trabajo, y al necesitar al menos un 10-20% más de horas, el coste total se incrementa en la misma proporción. Dado que el presupuesto actual es de 19,480 €, el coste podría subir a unos 21,428 € - 23,376 €.
 
-**Aumento en el Costo de Recursos Especializados:** Dependiendo de la naturaleza de la corrección, podría ser necesario involucrar a recursos especializados (como testers o analistas adicionales) para realizar pruebas de calidad y validación, incrementando aún más el costo.
+**Aumento en el Costo de Recursos Especializados:** Si las correcciones requieren pruebas detalladas, podría ser necesario añadir especialistas como testers o analistas, lo que incrementa aún más el costo.
 
-**Costos Indirectos por Retrasos:** Los retrasos podrían generar costos adicionales asociados, como mayor uso de infraestructura, software de pruebas o herramientas adicionales. Además, en caso de trabajar con clientes o proveedores externos, podrían generarse penalizaciones o cargos adicionales.
+**Costos Indirectos por Retrasos:** Los retrasos pueden causar costos adicionales por mayor uso de infraestructura y herramientas de pruebas. Además, si colaboramos con clientes o proveedores externos, podrían generarse cargos adicionales.
 
 ### FIABILIDAD
 En lo que se refiere a fiabilidad, destacaremos la **disponibilidad**, que se encarga de que el usuario pueda operar y acceder al sistema cuando lo necesite, con la menor cantidad de interrupciones posibles. Una alta disponibilidad hace que crezca la confianza del usuario en el sistema. Por otro lado, una baja disponibilidad puede llevar a que el cliente no quede satisfecho y afectar la reputación del software.
+
+`Impacto en la Planificación`
+
+**Nuevas Actividades para Asegurar Disponibilidad:** Para alcanzar un alto nivel de disponibilidad, se pueden añadir tareas para implementar redundancia, realizar pruebas de carga y monitoreo del sistema. Esto requerirá añadir nuevas fases en el diagrama de Gantt.
+
+**Iteraciones de Pruebas de Fiabilidad y Monitoreo:** A diferencia de las pruebas funcionales, las de disponibilidad requieren evaluar la estabilidad en diferentes condiciones (como carga alta o fallos de red), lo que podría extender cada iteración en algunos días.
+
+**Mantenimiento Programado en el Cronograma:** Es importante incluir periodos de mantenimiento en el cronograma para evitar que afecten la operatividad del sistema. Esto implica planificar tiempos de bloqueo en los que no se realizarán cambios.
+
+`Impacto en el Coste`
+
+**Incremento en Costes de Infraestructura:** Garantizar la disponibilidad exige infraestructura confiable y redundante, como servidores de respaldo y sistemas de failover, lo cual representa un costo significativo.
+
+**Costos de Mantenimiento y Monitoreo Continuo:** Mantener la disponibilidad requiere monitoreo constante del sistema y personal de soporte en turnos, lo cual eleva los gastos de mantenimiento.
+
+**Costos de Pruebas Especializadas:** Las pruebas de disponibilidad incluyen pruebas de carga y estrés, que suelen ser costosas y pueden requerir entornos específicos, simuladores de carga y herramientas avanzadas, lo que incrementa el presupuesto.
 
 ### COMPATIBILIDAD
 La compatibilidad en el contexto de **coexistencia** significa que el software funciona bien en entornos compartidos, en otros sistemas o aplicaciones sin causar interferencias. Un software que coexiste bien con otras aplicaciones se adapta mejor al entorno del usuario, dándole una experiencia fluida. Si no hay coexistencia, podría haber conflictos entre archivos, se consuma una gran cantidad de recursos o incluso afecte a otras aplicaciones. Para asegurarnos que nuestro proyecto es coexistente, deberemos probar el software en diferentes sistemas operativos, con distintos navegadores, y con otras aplicaciones para asegurarnos de que no hay conflictos.

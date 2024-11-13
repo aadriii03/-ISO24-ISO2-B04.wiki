@@ -3,6 +3,23 @@ La calidad es un aspecto muy importante para cualquier proyecto software, ya que
 ### ADECUACIÓN FUNCIONAL
 Con respecto a la adecuación funcional, prestaremos especial atención a la **corrección funcional**, la cuál se centra en que cada función implementada cumple exactamente con el propósito esperado. Si la corrección funcional es alta, el software se moldea las necesidades del usuario sin errores de funcionamiento. Esto hará que cliente esté satisfecho y ahorrará tener que repetir el trabajo, lo que disminuye tiempo y costos a largo plazo. Para garantizar la corrección funcional, es clave que involucremos a los usuarios en la fase de análisis de requisitos.
 
+`Impacto en la Planificación`
+
+**Incremento de Duración:** Al añadir una fase de corrección funcional, las iteraciones actuales podrían necesitar más tiempo. Esto implicaría agregar horas adicionales para cada miembro del equipo involucrado en la revisión y corrección de funcionalidades. Las fases podrían extenderse, particularmente en las últimas iteraciones, que generalmente son momentos críticos para ajustes y pruebas.
+
+**Nuevas Tareas en el Diagrama de Gantt:** En el diagrama actual, habría que añadir tareas adicionales relacionadas con pruebas y validaciones funcionales. Esto podría alargar el cronograma en varias semanas dependiendo de la complejidad de las correcciones necesarias.
+
+**Retrasos Potenciales en Entregas:** Como la corrección funcional implica pruebas y ajustes adicionales, es posible que haya retrasos en la entrega de las fases. Esto podría desbordarse en iteraciones sucesivas, especialmente si los errores o mejoras requieren varios ciclos de revisión.
+Fases Iterativas de Corrección: Si se implementa una política de corrección funcional iterativa, puede ser necesario repetir ciertos procesos, lo cual alarga la duración total del proyecto.
+
+`Impacto en el Coste`
+
+**Incremento de Coste Directo:** Cada iteración ya tiene un coste específico asignado. Agregar correcciones funcionales implicaría costos adicionales en forma de horas de trabajo. Suponiendo que cada iteración necesita al menos un 10-20% más de tiempo para realizar correcciones, esto sumaría entre un 10% y 20% adicional al coste total del proyecto, que actualmente es de 19,480 €. Esto podría llevar el presupuesto total a aproximadamente 21,428 € - 23,376 €.
+
+**Aumento en el Costo de Recursos Especializados:** Dependiendo de la naturaleza de la corrección, podría ser necesario involucrar a recursos especializados (como testers o analistas adicionales) para realizar pruebas de calidad y validación, incrementando aún más el costo.
+
+**Costos Indirectos por Retrasos:** Los retrasos podrían generar costos adicionales asociados, como mayor uso de infraestructura, software de pruebas o herramientas adicionales. Además, en caso de trabajar con clientes o proveedores externos, podrían generarse penalizaciones o cargos adicionales.
+
 ### FIABILIDAD
 En lo que se refiere a fiabilidad, destacaremos la **disponibilidad**, que se encarga de que el usuario pueda operar y acceder al sistema cuando lo necesite, con la menor cantidad de interrupciones posibles. Una alta disponibilidad hace que crezca la confianza del usuario en el sistema. Por otro lado, una baja disponibilidad puede llevar a que el cliente no quede satisfecho y afectar la reputación del software.
 

@@ -60,7 +60,7 @@ La compatibilidad en el contexto de **coexistencia** significa que el software f
 ### SEGURIDAD
 En cuanto a la seguridad, para nuestro proyecto nos enfocaremos en el concepto de **integridad**, es decir, garantizar que los datos no se modifiquen o corrompan sin autorización. Mantener la integridad de los datos es primordial para transmitir confianza y cumplir con normativas y regulaciones de protección de datos. Los fallos en integridad pueden afectar la credibilidad del software, que los usuarios se vean perjudicados. Es por ello que sería interesante implementar controles de acceso, autenticación y autorizaciones fuertes para este proyecto. 
 
-**Impacto en la planificación**
+`Impacto en la planificación`
 
 **Fases Adicionales para Validación de Integridad:** Mantener la integridad de los datos requiere implementar reglas y controles específicos para asegurar la consistencia y precisión de la información. Esto implica añadir tareas en el cronograma para el diseño de controles, validación de datos y mecanismos de auditoría en cada fase de desarrollo, para detectar y prevenir problemas desde el inicio.
 

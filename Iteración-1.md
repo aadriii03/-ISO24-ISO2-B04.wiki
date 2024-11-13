@@ -21,6 +21,8 @@ CDU11: Describir los datos mediante los metadatos correspondientes a nivel conce
 
 # Diseño 
 ## Diagrama de clases
+![image](https://github.com/user-attachments/assets/d5751a53-b2e3-4f44-9de9-ee86776c17a7)
+
 
 
 # Implementación

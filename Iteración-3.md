@@ -37,6 +37,7 @@ CDU13: Asignar tareas mediante un sistema online
 
 
 # Pruebas
+![image](https://github.com/user-attachments/assets/480e853b-e7df-40c8-afa2-e8bff2129760)
 
 # Conseguido con esta iteración
 

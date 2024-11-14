@@ -30,6 +30,7 @@ CDU10: Descubrir datos contenidos en las bases de datos de la organización medi
 
 
 # Pruebas
+![image](https://github.com/user-attachments/assets/48fff984-93ba-4ede-b649-7e1bc882a33d)
 
 # Conseguido con esta iteración
 

@@ -21,6 +21,7 @@ CDU14: Comprobar la calidad del dato mediante pruebas y evaluaciones
 
 
 # Pruebas
+![image](https://github.com/user-attachments/assets/0eb4e11f-1bd1-4ece-9128-5b12e43f0cf2)
 
 # Conseguido con esta iteración
 

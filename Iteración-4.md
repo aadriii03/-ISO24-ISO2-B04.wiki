@@ -20,6 +20,7 @@ CDU7: Permitir compartir y gestionar los permisos de compartición/autorización
 
 
 # Pruebas
+![image](https://github.com/user-attachments/assets/dbbe395a-5208-4844-8564-b9ff5a2eca2f)
 
 # Conseguido con esta iteración
 

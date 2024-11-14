@@ -18,6 +18,7 @@ CDU12: Describir el ciclo de vida del dato en los sistemas de información de la
 
 
 # Pruebas
+![image](https://github.com/user-attachments/assets/6a1bae08-908d-4900-abd2-23afbdbde152)
 
 # Conseguido con esta iteración
 

@@ -22,6 +22,7 @@ CDU9: Disponer de un sistema de solicitud, alertas y avisos sobre los conjuntos 
 
 
 # Pruebas
+![image](https://github.com/user-attachments/assets/2d01a9ae-2e90-4658-8f0c-5a5660953719)
 
 # Conseguido con esta iteración
 

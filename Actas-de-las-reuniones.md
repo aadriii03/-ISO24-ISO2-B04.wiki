@@ -177,3 +177,29 @@ Jerónimo de la Cruz de Juan
 * Rellenar la wiki con las iteraciones.
 
 **Día y hora de la reunión:** 10 de Noviembre a las 19:30h
+
+
+
+## REUNIÓN 17 DE NOVIEMBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Comentada solución al fallo de la implementación cliente/servidor.
+* Se puede hacer parte de la planificación del servidor con lo que tenemos.
+
+**Problemas encontrados**
+* Ver cómo implementar cliente.
+
+**Tareas futuras**
+* Hacer nueva planificación.
+* Instalarnos todos maven en eclipse.
+* Repasar requisitos y casos de uso.
+
+**Día y hora de la reunión:** 17 de Noviembre a las 19:30h

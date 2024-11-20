@@ -158,10 +158,6 @@ Mapeado UM:
 | CDU13   | Asignar tareas mediante un sistema online | 
 | CDU14   | Comprobar la calidad del dato mediante pruebas y evaluaciones | 
 
-## Consideraciones importantes
-### Organización del trabajo de cliente y servidor por cada iteración
-En cada iteración se trabajará de manera integrada en el cliente y el servidor, asegurando una sincronización eficiente entre ambos componentes y maximizando la agilidad en el desarrollo. Este enfoque permite validar funcionalidades de extremo a extremo en cada ciclo, garantizando una mayor cohesión y adaptabilidad del sistema.
-
 ## Grupos funcionales (GF)
 | GF  | CDU                   | Definición                                               |
 |-----|-----------------------|---------------------------------------------------------|
@@ -171,17 +167,29 @@ En cada iteración se trabajará de manera integrada en el cliente y el servidor
 | GF4 | CDU9, CDU10           |Gestión de flujos de trabajo, generación de reportes y descubrimiento de datos|
 | GF5 | CDU12, CDU2           |Documentación de procesos y descripción del ciclo de vida de los datos|
 
+# Consideraciones importantes
+### Organización del trabajo de cliente y servidor por cada iteración
+En cada iteración se trabajará de manera integrada en el cliente y el servidor, asegurando una sincronización eficiente entre ambos componentes y maximizando la agilidad en el desarrollo. Este enfoque permite validar funcionalidades de extremo a extremo en cada ciclo, garantizando una mayor cohesión y adaptabilidad del sistema.
 
-# Estimaciones de tiempo
+# Planificación de las iteraciones del Servidor
 
-| Iteración | GF  | RF | CDU | Definición | Requisitos | Análisis | Diseño | Implementación | Pruebas |
-|-----------|-----|-------------------|-------------------------|------------|------------|----------|--------|------------|---------|
-| It1 | GF1 | RF.PD.01, RF.PD.09, RF.ID.01, RF.ID.02 | CDU1, CDU8, CDU11       | Configurar proyectos y trabajar con metadatos básicos| | | | | |
-| It2 | GF2 | RF.PD.02, RF.GS.01, RF.PD.04           | CDU4, CDU7, CDU6        | Incorporar gestión de permisos, asignación de colaboradores y dominios de datos| | | | | |
-| It3 | GF3 | RF.PD.03, RF.GC.01, RF.PD.06           | CDU5, CDU14, CDU13      | Abordar clasificación de datos, calidad y tareas| | | | | |
-| It4 | GF4 | RF.PD.05, RF.GC.03, RF.ID.04           | CDU9, CDU10             | Desarrollar flujos de trabajo, reportes y descubrimiento de datos| | | | | |
-| It5 | GF5 | RF.PD.07, RF.PD.08, RF.ID.03           | CDU12, CDU2             | Finalizar con documentación de procesos y descripción del ciclo de vida| | | | | |
+| Iteración | RF                                      | CDU                     | Definición                                        | Rol del servidor                         | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
+| It1       | RF.PD.01, RF.PD.09                     | CDU1, CDU11             | Configurar proyectos y describir metadatos      | Procesar datos de proyectos y gestionar metadatos |            |          |        |                |         |
+| It2       | RF.PD.02, RF.GS.01, RF.PD.04           | CDU4, CDU7, CDU6        | Gestión de permisos, colaboradores y dominios  | Proveer APIs para asignación y permisos  |            |          |        |                |         |
+| It3       | RF.PD.03, RF.GC.01                     | CDU5, CDU14             | Clasificar datos y medir calidad                | Gestionar categorías y cálculos de calidad |            |          |        |                |         |
+| It4       | RF.PD.05, RF.GC.03                     | CDU9                    | Aprobación/rechazo de flujos y generación de reportes | Proveer lógica para flujos y reportes   |            |          |        |                |         |
+| It5       | RF.PD.07, RF.PD.08                     | CDU12, CDU2             | Documentar procesos y describir el ciclo de vida del dato | Almacenar y gestionar datos documentales |            |          |        |                |         |
 
+# Planificación para el Cliente
+
+| Iteración | RF                                      | CDU                     | Definición                                        | Rol del cliente                          | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
+| It1       | RF.ID.01, RF.ID.02                     | CDU1, CDU8              | Proponer datos y metadatos                      | Proveer interfaz para entrada de datos    |            |          |        |                |         |
+| It2       | RF.PD.02                               | CDU4                    | Seleccionar colaboradores para proyectos        | Interfaz para asignación de colaboradores |            |          |        |                |         |
+| It3       | RF.PD.06, RF.PD.03                     | CDU13, CDU5             | Asignar tareas y clasificar datos               | Pantallas para clasificación y gestión    |            |          |        |                |         |
+| It4       | RF.ID.04                               | CDU10                   | Descubrimiento de datos en repositorios         | Interfaz para explorar y solicitar datos  |            |          |        |                |         |
+| It5       | RF.ID.03                               | CDU9                    | Solicitar reportes y alertas de calidad         | Interfaz para solicitar reportes          |            |          |        |                |         |
 
 # Planificación
 

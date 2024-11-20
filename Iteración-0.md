@@ -169,7 +169,12 @@ Mapeado UM:
 
 # Consideraciones importantes
 ### Organización del trabajo de cliente y servidor por cada iteración
-En cada iteración se trabajará de manera integrada en el cliente y el servidor, asegurando una sincronización eficiente entre ambos componentes y maximizando la agilidad en el desarrollo. Este enfoque permite validar funcionalidades de extremo a extremo en cada ciclo, garantizando una mayor cohesión y adaptabilidad del sistema.
+
+En cada iteración se trabajará de manera integrada en el cliente y el servidor, asignando responsabilidades específicas a cada uno según los casos de uso y requisitos identificados. Mientras el cliente se enfoca en la interacción con el usuario y la validación inicial, el servidor implementa la lógica de negocio, almacenamiento y servicios necesarios. Este enfoque asegura una sincronización eficiente entre ambos componentes, permitiendo validar funcionalidades de extremo a extremo en cada ciclo y garantizar una mayor cohesión y escalabilidad del sistema.
+Con todo esto lo que queremos reflejar es: 
+* La separación de responsabilidades entre cliente y servidor.
+* La relación directa con los casos de uso y requisitos.
+* Los beneficios del enfoque integrado y la validación continua.
 
 # Planificación de las iteraciones del Servidor
 

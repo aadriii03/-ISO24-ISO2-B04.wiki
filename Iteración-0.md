@@ -159,6 +159,8 @@ Mapeado UM:
 | CDU14   | Comprobar la calidad del dato mediante pruebas y evaluaciones | 
 
 ## Consideraciones importantes
+### Organización del trabajo de cliente y servidor por cada iteración
+En cada iteración se trabajará de manera integrada en el cliente y el servidor, asegurando una sincronización eficiente entre ambos componentes y maximizando la agilidad en el desarrollo. Este enfoque permite validar funcionalidades de extremo a extremo en cada ciclo, garantizando una mayor cohesión y adaptabilidad del sistema.
 
 ## Grupos funcionales (GF)
 | GF  | CDU                   | Definición                                               |

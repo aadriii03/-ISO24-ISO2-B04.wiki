@@ -163,28 +163,27 @@ Mapeado UM:
 ## Grupos funcionales (GF)
 | GF  | CDU                   | Definición                                               |
 |-----|-----------------------|---------------------------------------------------------|
-| GF1 | CDU1, CDU8, CDU11     | Elaborar un mapa de activos, crear nuevos metadatos y describir los datos mediante los metadatos en 3 niveles |                                  | GF2 | CDU4, CDU6, CDU10     | Implicados, definir dominios y desubrir datos de la base de datos |
-| GF3 | CDU5, CDU3, CDU13, CDU2 | Clasificar,identificar y documentar requisitos, asignar tarear, documentar los procesos de negocio |
-| GF4 | CDU7                  | Permitir compartir y gestionar los permisos |
-| GF5 | CDU14                 | Comprobar la calidad del dato mediante pruebas y evaluaciones |
-| GF6 | CDU9                  | Disponer de un sistema de solicitud, alertas y aviso |
-| GF7 | CDU12                 | Describir el ciclo de vida del dato en los sistemas de información de la organización |
+| GF1 | CDU1, CDU8, CDU11     |Configuración de proyectos y descripción inicial de datos mediante metadatos|                      
+| GF2 | CDU4, CDU7, CDU6      |Gestión de permisos, asignación de colaboradores y definición de dominios de datos|
+| GF3 | CDU5, CDU14, CDU13    |Clasificación de datos, evaluación de calidad y asignación de tareas|
+| GF4 | CDU9, CDU10           |Gestión de flujos de trabajo, generación de reportes y descubrimiento de datos|
+| GF5 | CDU12, CDU2           |Documentación de procesos y descripción del ciclo de vida de los datos|
+
 
 # Estimaciones de tiempo
 
 | Iteración | GF  | RF | CDU | Definición | Requisitos | Análisis | Diseño | Implementación | Pruebas |
-|-----------|-----|----------------------------------|------------------------|------------------------------------------------|------------|----------|--------|----------------|---------|
-| It1 | GF1 | RF.ID.01,RF.PD.01, RF.PD.09, RF.ID.02  | CDU1, CDU8, CDU11     | Elaborar un mapa de activos y crear metadatos | 5 | 5 | 4 | 4 | 2 |     
-| It2 | GF2 | RF.ID.04, RF.PD.02, RF.PD.04 | CDU4, CDU6, CDU10| Definir dominios y descubrir datos | 5 | 5 | 4 | 4 | 2 |
-| It3 | GF3 | RF.PD.03, RF.PD.06, RF.PD.08 | CDU5, CDU3, CDU13, CDU2 | Clasificar, identificar requisitos y documentar procesos| 5 | 5 | 4 | 4 | 2 |
-| It4 | GF4 | RF.GS.01, RF.UM.01 | CDU7 | Gestionar permisos de acceso| 3 | 3 | 4 | 4 | 3 |
-| It5 | GF5 | RF.GC.01, RF.GC.02 | CDU14 | Evaluar la calidad del dato| 3 | 4 | 3 | 3 | 2 |
-| It6 | GF6 | RF.GC.03, RF.ID.03, RF.PD.05 | CDU9 | Sistema de solicitudes y alertas      | 3 | 3 | 4 | 5 | 2 |
-| It7 | GF7 | RF.PD.07 | CDU12 | Describir el ciclo de vida del dato  | 3 | 3 | 4 | 5 | 3 |
+|-----------|-----|-------------------|-------------------------|------------|------------|----------|--------|------------|---------|
+| It1 | GF1 | RF.PD.01, RF.PD.09, RF.ID.01, RF.ID.02 | CDU1, CDU8, CDU11       | Configurar proyectos y trabajar con metadatos básicos| | | | | |
+| It2 | GF2 | RF.PD.02, RF.GS.01, RF.PD.04           | CDU4, CDU7, CDU6        | Incorporar gestión de permisos, asignación de colaboradores y dominios de datos| | | | | |
+| It3 | GF3 | RF.PD.03, RF.GC.01, RF.PD.06           | CDU5, CDU14, CDU13      | Abordar clasificación de datos, calidad y tareas| | | | | |
+| It4 | GF4 | RF.PD.05, RF.GC.03, RF.ID.04           | CDU9, CDU10             | Desarrollar flujos de trabajo, reportes y descubrimiento de datos| | | | | |
+| It5 | GF5 | RF.PD.07, RF.PD.08, RF.ID.03           | CDU12, CDU2             | Finalizar con documentación de procesos y descripción del ciclo de vida| | | | | |
+
 
 # Planificación
 
-En primer lugar organizamos las etapas que tendría cada una de las iteraciones del proyecto en este caso 7 siguiendo como referencia el Proceso Unificado de Desarollo (PUD). Una vez organizadas pasamos a realizar unas estimaciones de tiempo y como tenemos 2 especialistas para cada tarea decidimos realizar solapamiento entre las actividades teniendo en cuenta que no contradiga el PUD. Como resultado obtuvimos la duración del proyecto teniendo en cuenta la iteración 0 (planificación) y una iteración final (integración) la siguiente tabla con la duración y coste del proyecto. 
+En primer lugar organizamos las etapas que tendría cada una de las iteraciones del proyecto en este caso 7 siguiendo como referencia el Proceso Unificado de Desarrollo (PUD). Una vez organizadas pasamos a realizar unas estimaciones de tiempo y como tenemos 2 especialistas para cada tarea decidimos realizar solapamiento entre las actividades teniendo en cuenta que no contradiga el PUD. Como resultado obtuvimos la duración del proyecto teniendo en cuenta la iteración 0 (planificación) y una iteración final (integración) la siguiente tabla con la duración y coste del proyecto. 
 
 ![image](https://github.com/user-attachments/assets/e442f577-ac29-49ac-bd7c-3303fc53b5f4)
 

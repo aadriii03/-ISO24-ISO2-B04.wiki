@@ -158,7 +158,7 @@ Mapeado UM:
 | CDU13   | Asignar tareas mediante un sistema online | 
 | CDU14   | Comprobar la calidad del dato mediante pruebas y evaluaciones | 
 
-## Grupos funcionales (GF)
+## 3. Grupos funcionales (GF)
 | GF  | CDU                   | Definición                                               |
 |-----|-----------------------|---------------------------------------------------------|
 | GF1 | CDU1, CDU8, CDU11     |Configuración de proyectos y descripción inicial de datos mediante metadatos|                      
@@ -167,8 +167,8 @@ Mapeado UM:
 | GF4 | CDU9, CDU10           |Gestión de flujos de trabajo, generación de reportes y descubrimiento de datos|
 | GF5 | CDU12, CDU2           |Documentación de procesos y descripción del ciclo de vida de los datos|
 
-# Consideraciones importantes
-### Organización del trabajo de cliente y servidor por cada iteración
+# 4. Consideraciones importantes
+## 4.1. Organización del trabajo de cliente y servidor por cada iteración
 
 En cada iteración se trabajará de manera integrada en el cliente y el servidor, asignando responsabilidades específicas a cada uno según los casos de uso y requisitos identificados. Mientras el cliente se enfoca en la interacción con el usuario y la validación inicial, el servidor implementa la lógica de negocio, almacenamiento y servicios necesarios. Este enfoque asegura una sincronización eficiente entre ambos componentes, permitiendo validar funcionalidades de extremo a extremo en cada ciclo y garantizar una mayor cohesión y escalabilidad del sistema.
 Con todo esto lo que queremos reflejar es: 
@@ -176,7 +176,9 @@ Con todo esto lo que queremos reflejar es:
 * La relación directa con los casos de uso y requisitos.
 * Los beneficios del enfoque integrado y la validación continua.
 
-# Planificación de las iteraciones del Servidor
+# 5. Estimaciones de tiempo
+
+## 5.1. Planificación de las iteraciones del Servidor
 
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del servidor                         | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
@@ -186,7 +188,7 @@ Con todo esto lo que queremos reflejar es:
 | It4       | RF.PD.05, RF.GC.03                     | CDU9                    | Aprobación/rechazo de flujos y generación de reportes | Proveer lógica para flujos y reportes   |            |          |        |                |         |
 | It5       | RF.PD.07, RF.PD.08                     | CDU12, CDU2             | Documentar procesos y describir el ciclo de vida del dato | Almacenar y gestionar datos documentales |            |          |        |                |         |
 
-# Planificación para el Cliente
+## 5.2. Planificación de las iteraciones del Cliente
 
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del cliente                          | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
@@ -196,7 +198,7 @@ Con todo esto lo que queremos reflejar es:
 | It4       | RF.ID.04                               | CDU10                   | Descubrimiento de datos en repositorios         | Interfaz para explorar y solicitar datos  |            |          |        |                |         |
 | It5       | RF.ID.03                               | CDU9                    | Solicitar reportes y alertas de calidad         | Interfaz para solicitar reportes          |            |          |        |                |         |
 
-# Planificación
+# 6. Planificación
 
 En primer lugar organizamos las etapas que tendría cada una de las iteraciones del proyecto en este caso 7 siguiendo como referencia el Proceso Unificado de Desarrollo (PUD). Una vez organizadas pasamos a realizar unas estimaciones de tiempo y como tenemos 2 especialistas para cada tarea decidimos realizar solapamiento entre las actividades teniendo en cuenta que no contradiga el PUD. Como resultado obtuvimos la duración del proyecto teniendo en cuenta la iteración 0 (planificación) y una iteración final (integración) la siguiente tabla con la duración y coste del proyecto. 
 

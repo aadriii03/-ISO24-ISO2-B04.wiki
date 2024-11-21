@@ -69,15 +69,15 @@ Describir datos mediante los metadatos correspondientes a nivel conceptual, lóg
 Mapeado PD:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.PD.01  |  CDU1   | 1             |   1           | Configurar proyectos para el mapa de activos de datos |
-| RF.PD.02  |  CDU4   | 2             |   2           | Seleccionar colaboradores para el proyecto         |
-| RF.PD.03  |CDU5, CDU3| 3            |   3           | Identificar, clasificar y categorizar los datos    |
-| RF.PD.04  |  CDU6   | 2             |   2           | Seleccionar orígenes de datos                     |
-| RF.PD.05  |  CDU9   | 4             |   6            | Aprobar o rechazar flujos de trabajo              |
-| RF.PD.06  |  CDU13  | 3             |   3           | Asignar tareas mediante el sistema de ticketing   |
-| RF.PD.07  |  CDU12  | 7             |   7            | Finalizar proyectos                               |
-| RF.PD.08  |  CDU2   | 3             |   3           | Documentar procesos de negocio                    |
-| RF.PD.09  |  CDU11  | 1             |   1           | Describir datos mediante los metadatos en 3 niveles|     
+| RF.PD.01  |  CDU1   | 1             |   1 (Servidor)| Configurar proyectos para el mapa de activos de datos |
+| RF.PD.02  |  CDU4   | 2             |   2 (Servidor)| Seleccionar colaboradores para el proyecto         |
+| RF.PD.03  |CDU5, CDU3| 3            |   3 (Servidor)| Identificar, clasificar y categorizar los datos    |
+| RF.PD.04  |  CDU6   | 2             |   2 (Servidor)| Seleccionar orígenes de datos                     |
+| RF.PD.05  |  CDU9   | 4             |   4 (Servidor)| Aprobar o rechazar flujos de trabajo              |
+| RF.PD.06  |  CDU13  | 3             |   3 (Cliente) | Asignar tareas mediante el sistema de ticketing   |
+| RF.PD.07  |  CDU12  | 7             |   5 (Servidor)| Finalizar proyectos                               |
+| RF.PD.08  |  CDU2   | 3             |   5 (Servidor)| Documentar procesos de negocio                    |
+| RF.PD.09  |  CDU11  | 1             |   1 (Servidor)| Describir datos mediante los metadatos en 3 niveles|     
 
 
 Para los usuarios que hacen del rol de **implicados en los datos** tenemos los siguientes requisitos funcionales:
@@ -97,10 +97,10 @@ Descubrir datos contenidos en las bases de datos de la organización mediante la
 Mapeado ID: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.ID.01  |  CDU1   | 1             |        1       | Proponer datos al mapa de datos                   |
-| RF.ID.02  |  CDU8   | 1             |        1      | Proponer metadatos para los datos identificados   |
-| RF.ID.03  |  CDU9   | 6             |        6       | Solicitar informes de calidad del dato            |
-| RF.ID.04  |  CDU10  | 2             |        2      | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorio|
+| RF.ID.01  |  CDU1   | 1             |   1 (Cliente) | Proponer datos al mapa de datos                   |
+| RF.ID.02  |  CDU8   | 1             |   1 (Cliente) | Proponer metadatos para los datos identificados   |
+| RF.ID.03  |  CDU9   | 6             |   5 (Cliente) | Solicitar informes de calidad del dato            |
+| RF.ID.04  |  CDU10  | 2             |   4 (Cliente) | Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de conexiones a repositorio|
 
 Para los usuarios que hacen del rol de **gestores de seguridad** tenemos los siguientes requisitos funcionales:
 
@@ -110,7 +110,7 @@ Los gestores de seguridad podrán administrar los permisos de acceso a los disti
 Mapeado GS:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GS.01  |  CDU7   | 4             |     4          | Administrar permisos de acceso a los distintos tipos de usuario |
+| RF.GS.01  |  CDU7   | 4             |   2 (Cliente) | Administrar permisos de acceso a los distintos tipos de usuario |
 
 Para los usuarios que hacen del rol de **gestores de calidad** de datos tenemos los siguientes requisitos funcionales:
 
@@ -126,9 +126,9 @@ Los gestores de calidad de datos podrán elaborar reportes de calidad sobre los 
 Mapeado GC:
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.GC.01  |CDU14    | 5             |      5         | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.02  |CDU14    | 5             |      5        | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
-| RF.GC.03  |  CDU9   | 6             |      6         | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
+| RF.GC.01  |CDU14    | 5             |  3 (Servidor) | Realizar mediciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.02  |CDU14    | 5             |  4 (Servidor) | Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos |
+| RF.GC.03  |  CDU9   | 6             |  4 (Servidor) | Realizar reportes de calidad de datos sobre los mapas de activos de datos a quien lo solicite |
 
 Para los usuarios que hacen del rol de **usuarios de metadatos** tenemos los siguientes requisitos funcionales:
 
@@ -138,7 +138,7 @@ Los usuarios de metadatos podrán acceder a los metadatos y a los distintos tipo
 Mapeado UM: 
 | **RF#**   | **CDU** | **Prioridad** | **Iteración** | **Definición**                                    |
 |-----------|---------|---------------|---------------|---------------------------------------------------|
-| RF.UM.01  |CDU7     | 4             |     4          | Acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad |
+| RF.UM.01  |CDU7     | 4             |  2 (Servidor) | Acceder a los metadatos y a los distintos tipos de activos, considerando las restricciones de seguridad |
 
 ## 2.2. Definición de los casos de uso 
 | **CDU** | **Definición**                                                                                                      |
@@ -183,7 +183,7 @@ Con todo esto lo que queremos reflejar es:
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del servidor                         | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
 | It1       | RF.PD.01, RF.PD.09                     | CDU1, CDU11             | Configurar proyectos y describir metadatos      | Procesar datos de proyectos y gestionar metadatos |            |          |        |                |         |
-| It2       | RF.PD.02, RF.GS.01, RF.PD.04           | CDU4, CDU7, CDU6        | Gestión de permisos, colaboradores y dominios  | Proveer APIs para asignación y permisos  |            |          |        |                |         |
+| It2       | RF.PD.02, RF.GS.01, RF.PD.04 RF.UM.01 | CDU4, CDU7, CDU6        | Gestión de permisos, colaboradores y dominios  | Proveer APIs para asignación y permisos  |            |          |        |                |         |
 | It3       | RF.PD.03, RF.GC.01                     | CDU5, CDU14             | Clasificar datos y medir calidad                | Gestionar categorías y cálculos de calidad |            |          |        |                |         |
 | It4       | RF.PD.05, RF.GC.03                     | CDU9                    | Aprobación/rechazo de flujos y generación de reportes | Proveer lógica para flujos y reportes   |            |          |        |                |         |
 | It5       | RF.PD.07, RF.PD.08                     | CDU12, CDU2             | Documentar procesos y describir el ciclo de vida del dato | Almacenar y gestionar datos documentales |            |          |        |                |         |

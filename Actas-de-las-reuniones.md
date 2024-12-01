@@ -203,3 +203,35 @@ Jerónimo de la Cruz de Juan
 * Repasar requisitos y casos de uso.
 
 **Día y hora de la reunión:** 17 de Noviembre a las 19:30h
+
+
+
+## REUNIÓN 24 DE NOVIEMBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Nueva planificación.
+* Todos debemos tener la versión del visual paradigm 17.1.
+* Todos debemos tener el maven configurado para esta semana.
+
+**Problemas encontrados**
+* Imposibilidad para paralelizar por las versiones de los archivos visual paradigm.
+* Wiki desactualizada.
+* Dónde meter la antigua versión del proyecto.
+
+**Tareas futuras**
+* Adrián y Sergio esta semana empiezan con requisitos y análisis.
+* Laura y Jerónimo empiezan diseño e implementación.
+
+**Día y hora de la reunión:** 24 de Noviembre a las 20:00h
+
+
+
+## REUNIÓN 1 DE DICIEMBRE

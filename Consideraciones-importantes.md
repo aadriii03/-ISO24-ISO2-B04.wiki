@@ -4,10 +4,6 @@ Como se detalla en el acta de la reunión del 10 de noviembre, detectamos un err
 
 ![image](https://github.com/user-attachments/assets/bfa82097-2cf6-4ad9-b9d2-90c3f54d7499)
 
-
-***
-
-
 ## Error con el manejo de maven
 Inicialmente no utilizamos Maven, ya que asumimos erróneamente que en la fase de implementación no era necesario gestionar el proyecto con esta herramienta. Este fue un error significativo que identificamos durante una clase en la que el profesor explicó cómo debía ser la estructura de un proyecto Maven. Fue entonces cuando nos dimos cuenta de la importancia de esta herramienta para estructurar adecuadamente el proyecto.
 

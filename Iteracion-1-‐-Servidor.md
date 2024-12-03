@@ -1,9 +1,10 @@
 # Requisitos 
+
+## Diagrama de casos de uso
+
 ### CDU1: 
 
 ![image](https://github.com/user-attachments/assets/1ec74809-ed86-4952-9b2a-412bb585f531)
-
-## Diagrama de casos de uso
 
 # Análisis
 

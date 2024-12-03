@@ -1,12 +1,19 @@
 # Requisitos 
+### CDU1: 
+
+![image](https://github.com/user-attachments/assets/1ec74809-ed86-4952-9b2a-412bb585f531)
 
 ## Diagrama de casos de uso
 
 # Análisis
 
+![image](https://github.com/user-attachments/assets/4699291a-a5d4-4fb9-b606-8154ed772c88)
+
 ## Diagrama de análisis
 
 # Diseño
+
+![image](https://github.com/user-attachments/assets/4279ab88-de4f-4655-a00b-95643e6960ca)
 
 ## Diagrama de clases
 

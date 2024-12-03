@@ -1,10 +1,12 @@
 # Errores solucionados
+
 ## Error de colocación de los diagramas
 Como se detalla en el acta de la reunión del 10 de noviembre, detectamos un error en la ubicación de los diagramas de casos de uso y de clases. Para solucionarlo, decidimos adoptar el flujo de trabajo de Git Flow y crear una rama específica para realizar las correcciones necesarias. Esta rama contendrá los diagramas de análisis y los diagramas de clases de cada iteración, lo que nos permitirá hacer un merge con el resto del proyecto en el orden adecuado. Con esta estrategia, esperamos subsanar el error y asegurar que, al final del proyecto, contemos con toda la documentación requerida en su lugar correcto.
 
 ![image](https://github.com/user-attachments/assets/bfa82097-2cf6-4ad9-b9d2-90c3f54d7499)
 
 ## Error con el manejo de maven
+
 Inicialmente no utilizamos Maven, ya que asumimos erróneamente que en la fase de implementación no era necesario gestionar el proyecto con esta herramienta. Este fue un error significativo que identificamos durante una clase en la que el profesor explicó cómo debía ser la estructura de un proyecto Maven. Fue entonces cuando nos dimos cuenta de la importancia de esta herramienta para estructurar adecuadamente el proyecto.
 
 Posteriormente, en la reunión del 10 de noviembre, discutimos este problema y, tras consultar con el profesor, planteamos una solución. Coincidiendo con la necesidad de rehacer las iteraciones para corregir un error en la estructura cliente-servidor (tema que se detalla más adelante), decidimos aprovechar este punto de inflexión para implementar la estructura obligatoria basada en Maven. Creamos un proyecto Maven separado para el cliente y otro para el servidor, incorporando en cada uno los diferentes componentes correspondientes.
@@ -25,3 +27,11 @@ El 24 de noviembre organizamos nuevamente el repositorio del proyecto, siguiendo
 Tras completar esta reorganización, procedimos a crear las nuevas ramas para cliente y servidor, ajustándonos a la estructura cliente-servidor definida previamente. Antes de comenzar con la implementación, realizamos un breve análisis para asegurarnos de que la nueva estructura cumpliera con los requisitos del proyecto y estuviera correctamente configurada.
 
 El 28 de noviembre, según lo planificado en la agenda, iniciamos el desarrollo bajo esta nueva estructura, trabajando de forma independiente en las ramas de cliente y servidor
+
+## Error con el uso de diferentes archivos .vpp
+
+Durante el desarrollo del proyecto, decidimos utilizar múltiples archivos .vpp para diseñar los casos de uso, diagramas de análisis y diagramas de clases. Sin embargo, esto resultó ser un error significativo. La fragmentación en varios archivos dificultaba la organización y el acceso a todos los elementos del diseño, además de no cumplir con el objetivo de entregar un único archivo que contuviera todo el trabajo realizado a lo largo del proyecto.
+
+El 22 de noviembre, tras discutir este problema con el profesor, se tomó la decisión de unificar todo el diseño en un único archivo .vpp. Este archivo estará estructurado en carpetas que representen las diferentes fases del proyecto (requisitos, análisis y diseño) y las iteraciones implementadas. De esta forma, al finalizar el proyecto, el archivo contendrá una visión completa e integrada de todos los casos de uso y diagramas desarrollados.
+
+Este cambio también nos ayudó a trabajar de manera más simple y organizada. Al usar un único archivo, evitamos problemas de tener varias versiones y errores al unir todo el diseño. Además, fue más fácil realizar cambios y actualizaciones, ya que todo estaba en un solo lugar. Al final, este archivo único nos permitirá entregar un trabajo bien estructurado y claro, que muestre todo lo que hicimos durante el proyecto.

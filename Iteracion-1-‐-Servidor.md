@@ -8,9 +8,9 @@
 
 # Análisis
 
-![image](https://github.com/user-attachments/assets/4699291a-a5d4-4fb9-b606-8154ed772c88)
-
 ## Diagrama de análisis
+
+![image](https://github.com/user-attachments/assets/4699291a-a5d4-4fb9-b606-8154ed772c88)
 
 # Diseño
 

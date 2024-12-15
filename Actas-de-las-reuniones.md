@@ -265,7 +265,6 @@ Jerónimo de la Cruz de Juan
 Adrián Caballero Camacho - Coordinador
 Laura Díaz Mondéjar - Secretaria 
 Víctor de Manuel Alhambra 
-Sergio Carmona Povedano 
 Diego González Pérez-Serrano 
 Jerónimo de la Cruz de Juan
 

@@ -235,3 +235,46 @@ Jerónimo de la Cruz de Juan
 
 
 ## REUNIÓN 1 DE DICIEMBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Se han empezado las iteraciones con la nueva planificación.
+
+**Problemas encontrados**
+* Comentar a Ismael el número de iteraciones a realizar (3 o 4).
+
+**Tareas futuras**
+* Víctor y Diego hacen pruebas el lunes, acabando con la iteración 1 de servidor.
+* Comenzamos iteración  del servidor 2: el martes Adrián y Sergio hacen requisitos y análisis.
+* El jueves debe empezar la iteración 1 del cliente.
+
+**Día y hora de la reunión:** 1 de Diciembre a las 19:30h
+
+
+
+## REUNIÓN 8 DE DICIEMBRE
+
+**Asistentes a la reunión**
+Adrián Caballero Camacho - Coordinador
+Laura Díaz Mondéjar - Secretaria 
+Víctor de Manuel Alhambra 
+Sergio Carmona Povedano 
+Diego González Pérez-Serrano 
+Jerónimo de la Cruz de Juan
+
+**Temas tratados**
+* Esta semana que viene acabamos la iteración 1 del cliente y con ello esta fase del laboratorio.
+* Reparto de problemas de la parte de testing: Laura y Sergio primer problema, Adrián y Diego segundo problema y Jerónimo y Víctor el tercero.
+
+**Tareas futuras**
+* El lunes Laura y Jerónimo hacen diseño e implementación y Víctor y Diego hacen pruebas, acabando con la iteración 1 del cliente.
+* Cada pareja debe dejar al menos su código implementado.
+
+**Día y hora de la reunión:** 8 de Diciembre a las 20:00h

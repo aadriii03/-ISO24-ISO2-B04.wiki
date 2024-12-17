@@ -21,3 +21,5 @@
 # Implementación
 
 # Pruebas
+
+![image](https://github.com/user-attachments/assets/2b8212fc-855a-4083-93f8-81ab41c4faeb)

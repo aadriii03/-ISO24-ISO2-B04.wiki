@@ -13,5 +13,6 @@
 ## Diagrama de clases
 
 # Implementación
+![image](https://github.com/user-attachments/assets/fc58b37a-7898-4b28-8198-6fc4e53e05d0)
 
 # Pruebas

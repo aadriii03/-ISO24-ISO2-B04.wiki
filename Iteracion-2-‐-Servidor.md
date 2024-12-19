@@ -16,3 +16,4 @@
 ![image](https://github.com/user-attachments/assets/fc58b37a-7898-4b28-8198-6fc4e53e05d0)
 
 # Pruebas
+![image](https://github.com/user-attachments/assets/7bc12579-afc3-4f61-b9bd-483e29c34abf)

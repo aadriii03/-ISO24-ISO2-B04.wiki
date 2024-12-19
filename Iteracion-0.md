@@ -182,8 +182,8 @@ Con todo esto lo que queremos reflejar es:
 
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del servidor                         | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
-| It1       | RF.PD.01, RF.PD.09                     | CDU1, CDU11             | Configurar proyectos y describir metadatos      | Procesar datos de proyectos y gestionar metadatos |            |          |        |                |         |
-| It2       | RF.PD.02, RF.GS.01, RF.PD.04 RF.UM.01 | CDU4, CDU7, CDU6        | Gestión de permisos, colaboradores y dominios  | Proveer APIs para asignación y permisos  |            |          |        |                |         |
+| It1       | RF.PD.01, RF.PD.09                     | CDU1             | Configurar proyectos y describir metadatos      | Procesar datos de proyectos y gestionar metadatos |            |          |        |                |         |
+| It2       | RF.PD.02, RF.GS.01, RF.PD.04 RF.UM.01 |  CDU7        | Gestión de permisos, colaboradores y dominios  | Proveer APIs para asignación y permisos  |            |          |        |                |         |
 | It3       | RF.PD.03, RF.GC.01                     | CDU5, CDU14             | Clasificar datos y medir calidad                | Gestionar categorías y cálculos de calidad |            |          |        |                |         |
 | It4       | RF.PD.05, RF.GC.03                     | CDU9                    | Aprobación/rechazo de flujos y generación de reportes | Proveer lógica para flujos y reportes   |            |          |        |                |         |
 | It5       | RF.PD.07, RF.PD.08                     | CDU12, CDU2             | Documentar procesos y describir el ciclo de vida del dato | Almacenar y gestionar datos documentales |            |          |        |                |         |
@@ -192,7 +192,7 @@ Con todo esto lo que queremos reflejar es:
 
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del cliente                          | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
-| It1       | RF.ID.01, RF.ID.02                     | CDU1, CDU8              | Proponer datos y metadatos                      | Proveer interfaz para entrada de datos    |            |          |        |                |         |
+| It1       | RF.ID.01, RF.ID.02                     | CDU8             | Proponer datos y metadatos                      | Proveer interfaz para entrada de datos    |            |          |        |                |         |
 | It2       | RF.PD.02                               | CDU4                    | Seleccionar colaboradores para proyectos        | Interfaz para asignación de colaboradores |            |          |        |                |         |
 | It3       | RF.PD.06, RF.PD.03                     | CDU13, CDU5             | Asignar tareas y clasificar datos               | Pantallas para clasificación y gestión    |            |          |        |                |         |
 | It4       | RF.ID.04                               | CDU10                   | Descubrimiento de datos en repositorios         | Interfaz para explorar y solicitar datos  |            |          |        |                |         |

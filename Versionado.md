@@ -10,7 +10,8 @@ En este caso, hemos decidido que cada iteración del proyecto corresponda a un c
 
 | **COMPONENTES** | **V.1.0.0**                                   | **V.1.0.1**                                   | **V.1.1.0**                                   |
 |------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
-| **C.1 - Servidor**          |                                              |                                              |                                              |
+| **C.1 - Servidor**          |  Commit: ab9e816 Fecha: 3 dic Participantes: Adrian, Sergio, Laura, Jerónimo, Diego, Víctor
+                                            |                                              |                                              |
 |                  |                                              |                                              |                                              |
 | **C.2 - Servidor**          |                                              |                                              |                                              |
 |                  |                                              |                                              |                                              |

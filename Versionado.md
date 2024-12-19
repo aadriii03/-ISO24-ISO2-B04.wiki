@@ -18,14 +18,7 @@ En este caso, hemos decidido que cada iteración del proyecto corresponda a un c
 |                  |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor |                                              |
 | **C.1 - Cliente**|                                    |                                              |  CDU: CDU1                                             |
 |                  |    |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor                                             |
-| **C.4**          |                                              |                                              |                                              |
-|                  |                                              |                                              |                                              |
-| **C.5**          |                                              |                                              |                                              |
-|                  |                                              |                                              |                                              |
-| **C.6**          |                                              |                                              |                                              |
-|                  |                                              |                                              |                                              |
-| **C.7**          |                                              |                                              |                                              |
-|                  |                                              |                                              |                                              |
+
 
 
 

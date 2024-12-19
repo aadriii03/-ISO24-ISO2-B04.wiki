@@ -10,11 +10,21 @@ En este caso, hemos decidido que cada iteración del proyecto corresponda a un c
 
 | **COMPONENTES** | **V.1.0.0**                                   | **V.1.0.1**                                   | **V.1.1.0**                                   |
 |------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
-| **Commit:**      | `ab9e816`                                    |                                              |                                              |
-| **Fecha:**       | 3 dic                                        |                                              |                                              |
+| **Commit:**      | `ab9e816`                                    | `f00c1f9`                                    |                                              |
+| **Fecha:**       | 3 dic                                        | 13 dic                                       |                                              |
 | **C1 - Servidor**| CDU: CDU1                                    |                                              |                                              |
 |                  | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor |                                              |                                              |
-| **C2 - Servidor**|                                              |                                              |                                              |
+| **C2 - Servidor**|                                              | CDU: CDU7                                    |                                              |
+|                  |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor |                                              |
+| **C.3**          |                                              |                                              |                                              |
+|                  |                                              |                                              |                                              |
+| **C.4**          |                                              |                                              |                                              |
+|                  |                                              |                                              |                                              |
+| **C.5**          |                                              |                                              |                                              |
+|                  |                                              |                                              |                                              |
+| **C.6**          |                                              |                                              |                                              |
+|                  |                                              |                                              |                                              |
+| **C.7**          |                                              |                                              |                                              |
 |                  |                                              |                                              |                                              |
 
 

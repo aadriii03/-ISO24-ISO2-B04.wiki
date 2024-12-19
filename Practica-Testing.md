@@ -1,6 +1,7 @@
 # Links a los repositorios
 
 ## Problema 1
+https://github.com/[aadriii03/-ISO2-2024-Grupo-Testing-P2](https://github.com/aadriii03/-ISO2-2024-Grupo-Testing-P2)
 
 ## Problema 2
 

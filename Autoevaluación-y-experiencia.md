@@ -27,3 +27,15 @@ Trabajar en equipo ha sido uno de los grandes aprendizajes. He aprendido a valor
 He aprendido sobre todo tener una buena gestión y planificación temporal para poder entregar las tareas a tiempo. Esto de cara a un futuro será interesante puesto que en entornos profesionales la experiencia es similar.
 
 Una de las herramientas clave que también he aprendido a utilizar durante este proyecto es Maven, lo cual ha sido fundamental para gestionar las dependencias y automatizar el proceso de construcción del proyecto. Esta experiencia me ha permitido entender cómo esta herramienta facilita el desarrollo de software, optimizando el tiempo y asegurando un flujo de trabajo más ordenado.
+
+## Sergio Carmona Povedano
+
+### Opinión personal
+Este proyecto, ha sido sin duda de los más interesantes y ,del cual nos llevamos un gran aprendizaje, de todo lo que llevamos de carrera. Ha sido todo un reto para nosotros llevar una planificación y tener unos roles definidos que simulan a la perfección el funcionamiento de un proyecto software. A pesar de que la carga de trabajo quizás no es muy grande ya que una vez entendemos el uso de las diferentes herramientas es ir replicando el mismo proceso todo el rato, seguir a raja tabla la planificación, tener reuniones continuadas y utilizar herramientas que serán vitales en futuras experiencias profesionales ha sido lo que le ha dado la magia y ese grado de similitud real a la práctica. Desde mi punto de vista la práctica es vital para nosotros como futuros ingenieros, aunque debo decir que cambiaria algunas cosas para mejorar el laboratorio, entre ellas destaco las siguientes:
+- Mayor nivel de comunicación profesor/alumnos (ya que a medida que pasaban las semanas, se nos comunicaban cosas nuevas a implementar que nos hacían retroceder y tener que cambiar cosas para seguir). Creo que si se fuese más claro aún desde el principio no habrían tantos problemas de este tipo.
+- Ilustración de ejemplos: creo que se deberían enseñar proyectos de otros años y sus funcionalidades, ya que en un principio los alumnos se pueden ver abrumados con tanta información y tanta herramienta nueva a usar (a medida que pasan las sesiones te das cuenta que no es para tanto). 
+
+Por lo demás, felicito al profesorado por la magnífica práctica que nos han facilitado y todo el esfuerzo que han realizado para que entendamos a grandes rasgos como es en realidad el mundo profesional.
+
+### ¿En qué he mejorado como ingeniero software?
+He mejorado sobre todo en la toma de decisiones, así como saber mantener la templanza ante un problema de gran calibre (en nuestro caso cuando tuvimos el problema con la estructura cliente/servidor , lo cual, fue sin duda un punto crítico en el proyecto). He entendido el funcionamiento de herramientas como visual paradigm (a nivel de proyecto y versionado), Maven, entre otras... Por tanto, creo que salgo algo más preparado y entendiendo lo realmente importante de los proyectos.

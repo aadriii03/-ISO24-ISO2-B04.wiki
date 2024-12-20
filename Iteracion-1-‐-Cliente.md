@@ -10,7 +10,10 @@
 
 # Diseño
 
-## Diagrama de clases
+## Diagrama de clases de diseño
+
+![image](https://github.com/user-attachments/assets/88176b9d-c3c0-468f-9be7-9ff890f88fe0)
+
 
 # Implementación
 ![image](https://github.com/user-attachments/assets/da4f0462-9316-473e-ba0f-584bec61e1e3)

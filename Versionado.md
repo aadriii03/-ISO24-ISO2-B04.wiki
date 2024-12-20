@@ -12,7 +12,7 @@
 | **Fecha:**       | 3 dic                                        | 13 dic                                       |  11 dic                                            |
 | **C1 - Servidor**| CDU: CDU1                                    |                                              |                                              |
 |                  | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor |                                              |                                              |
-| **C2 - Servidor**|                                              | CDU: CDU7                                    |                                              |
+| **C2 - Servidor**|  f00c1f9                                          | CDU: CDU7                                    |                                              |
 |                  |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor |                                              |
 | **C.1 - Cliente**|                                    |                                              |  CDU: CDU8                                            |
 |                  |    |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor                                             |

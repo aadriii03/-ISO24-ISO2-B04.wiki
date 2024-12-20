@@ -200,7 +200,7 @@ Con todo esto lo que queremos reflejar es:
 | It4       | RF.ID.04                               | CDU10                   | Descubrimiento de datos en repositorios         | Interfaz para explorar y solicitar datos  |       X     |      X    |     X   |      X          |     X    |
 | It5       | RF.ID.03                               | CDU9                    | Solicitar reportes y alertas de calidad         | Interfaz para solicitar reportes          |     X       |    X      |    X    |      X         |  X      |
 
-# 6. Planificación
+# 6. Planificación (antigua)
 
 En primer lugar organizamos las etapas que tendría cada una de las iteraciones del proyecto en este caso 7 siguiendo como referencia el Proceso Unificado de Desarrollo (PUD). Una vez organizadas pasamos a realizar unas estimaciones de tiempo y como tenemos 2 especialistas para cada tarea decidimos realizar solapamiento entre las actividades teniendo en cuenta que no contradiga el PUD. Como resultado obtuvimos la duración del proyecto teniendo en cuenta la iteración 0 (planificación) y una iteración final (integración) la siguiente tabla con la duración y coste del proyecto. 
 
@@ -210,4 +210,8 @@ Una vez sabíamos la duración del proyecto con nuestras estimaciones realizamos
 
 ![image](https://github.com/user-attachments/assets/873bbc41-93a4-410b-b1d5-96f6e7e49759)
 
+# 6.1 Planificación (actual)
 
+Ya que tuvimos que realizar una nueva planificación debido al fallo que tuvimos en la estructura cliente/servidor, la hicimos más corta (3 iteraciones) tras comentarlo con el profesor Ismael. A continuación, adjunto el link al apartado de agenda (nueva) donde se podrá ver la planificación realizada, así como un análisis del costo del proyecto por iteración:
+
+https://github.com/aadriii03/-ISO24-ISO2-B04/wiki/Agenda-del-proyecto

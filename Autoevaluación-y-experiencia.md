@@ -56,3 +56,15 @@ Este proyecto ha sido algo tedioso al principio para adaptarnos al modelo del pr
 ### ¿En qué he mejorado como ingeniero software?
 
 La verdad que este proyecto me ha ayudado a mejorar en varios ámbitos como github ,maven... pero sobre todo en trabar en equipo , es algo que hasta que no lo tienes que hacer no le das la suficiente importancia en los proyectos ,ya que no es lo mismo un proyecto de 2 personas a uno como este de 6 personas ,también creo que nos prepara bastante para el día de mañana en el trabajo debido a que vamos a tener que trabajar siempre en grupos y la utilización de github creo q es una herramienta muy adecuada . En general creo q el trabajo te prepara bastante para el día de mañana ya que equivocarse y saber enmendarlo es parte del trabajo.
+
+## Jerónimo de la Cruz de Juan
+
+### Opinión Personal
+Este proyecto ha sido una experiencia muy enriquecedora tanto a nivel técnico como personal. Me ha permitido adentrarme en un entorno que simula la realidad profesional, enfrentándome a retos que van más allá del código, como la gestión del tiempo, la coordinación en equipo y la adaptación a los cambios. He aprendido a valorar la importancia de cada etapa del desarrollo, desde la planificación inicial hasta la entrega final.
+
+Además, trabajar con un equipo diverso ha sido una gran lección. Compartir ideas, coordinar tareas y resolver problemas de manera conjunta ha sido clave para el éxito del proyecto. Me llevo una mayor confianza en mis habilidades de comunicación y un entendimiento más profundo de cómo el trabajo en equipo puede potenciar los resultados individuales.
+
+### ¿En qué he mejorado como ingeniero software?
+Este proyecto me ha permitido mejorar en varias áreas esenciales. En primer lugar, la gestión del tiempo ha sido un aprendizaje significativo; cumplir con los plazos y organizar las tareas de manera eficiente ha sido un reto constante. También he ganado experiencia en el uso de herramientas como GitHub y Maven, lo que me ha ayudado a automatizar procesos y gestionar versiones de manera más profesional.
+
+Por último, pero no menos importante, he aprendido a abordar problemas complejos de manera metódica, manteniendo la calma y buscando soluciones creativas. Esto ha reforzado mi confianza para enfrentar desafíos técnicos y organizativos en futuros proyectos. Sin duda, este laboratorio me ha acercado un paso más a ser un ingeniero de software preparado para el mundo profesional.

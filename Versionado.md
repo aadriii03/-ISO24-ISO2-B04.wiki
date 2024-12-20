@@ -14,7 +14,7 @@
 |                  | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor |                                              |                                              |
 | **C2 - Servidor**|                                              | CDU: CDU7                                    |                                              |
 |                  |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor |                                              |
-| **C.1 - Cliente**|                                    |                                              |  CDU: CDU1                                             |
+| **C.1 - Cliente**|                                    |                                              |  CDU: CDU8                                            |
 |                  |    |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor                                             |
 
 Tras cada iteración se generaba un componente, en nuestro caso particular solo hemos podido generar con el tiempo que teníamos disponible un total de 3 componente (dos de servidor y uno de cliente). Asi pues, en total tenemos 3 versiones cada una con un componente final del proyecto.

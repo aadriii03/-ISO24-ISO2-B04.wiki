@@ -1,5 +1,6 @@
 ## Estimaciones de tiempo por iteraciones 
 El Excel de las estimaciones se dejerá adjunto con un link: https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/adrian_caballero2_alu_uclm_es/EdFIhGbqcg1PpGELOHYmcs0B_lZ7TTxX87mYy_JnzU7XUg?e=uh0Hhs
+
 ![image](https://github.com/user-attachments/assets/3d581fcf-b79e-4bb9-ad71-7d433df6fe73)
 
 Como se puede observar en un principio tras solucionar el error de la estructura errónea planificamos un total de 3 iteraciones, 2 de servidor y o1del cliente. Debido al escaso tiempo que teníamos tras solucionar el error decidimos llevar a cabo estas 3 iteraciones en total, tal y como se acordó con el profesor en la clase del 15 de noviembre.
@@ -15,6 +16,7 @@ Como calendario para seguir un orden durante todo el proyecto, optamos por hacer
 ***
 ## Durante el proyecto
 Link al excel de las horas imputadas: https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/adrian_caballero2_alu_uclm_es/EYNgp6FdwxNGsECX-z6_u1YBzRxC15L1DTjU7Fv6CmfvDA?e=e4Gr3L
+
 En el desarrollo de las iteraciones a lo largo del proyecto llevamos un Excel donde se anotaba el día, cantidad de horas de trabajo, la fase en la que se trabaja y quien es el trabajador. Cómo resultado obtenemos una tabla como la siguiente:
 ![image](https://github.com/user-attachments/assets/5dfc0090-1240-4901-bdad-c5184abd2cd0)
 

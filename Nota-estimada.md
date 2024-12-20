@@ -1,0 +1,1 @@
+Tras haber realizado todo el proyecto de laboratorio y haber comentado la posible nota que creemos que merecemos, hemos llegado a la conclusión que entre un 7,5-8 puede ser la nota que nos merezcamos. Creemos que podríamos haberlo hecho mejor pero estamos satisfechos por todo el trabajo realizado durante todo el laboratorio.

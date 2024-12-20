@@ -192,11 +192,11 @@ Con todo esto lo que queremos reflejar es:
 
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del cliente                          | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
-| It1       | RF.ID.01, RF.ID.02                     | CDU8             | Proponer datos y metadatos                      | Proveer interfaz para entrada de datos    |            |          |        |                |         |
-| It2       | RF.PD.02                               | CDU4                    | Seleccionar colaboradores para proyectos        | Interfaz para asignación de colaboradores |            |          |        |                |         |
-| It3       | RF.PD.06, RF.PD.03                     | CDU13             | Asignar tareas y clasificar datos               | Pantallas para clasificación y gestión    |            |          |        |                |         |
-| It4       | RF.ID.04                               | CDU10                   | Descubrimiento de datos en repositorios         | Interfaz para explorar y solicitar datos  |            |          |        |                |         |
-| It5       | RF.ID.03                               | CDU9                    | Solicitar reportes y alertas de calidad         | Interfaz para solicitar reportes          |            |          |        |                |         |
+| It1       | RF.ID.01, RF.ID.02                     | CDU8             | Proponer datos y metadatos                      | Proveer interfaz para entrada de datos    |      4      |      4    |    4    |         3       |     1    |
+| It2       | RF.PD.02                               | CDU4                    | Seleccionar colaboradores para proyectos        | Interfaz para asignación de colaboradores |       X     |       X   |     X   |     X           |      X   |
+| It3       | RF.PD.06, RF.PD.03                     | CDU13             | Asignar tareas y clasificar datos               | Pantallas para clasificación y gestión    |    X        |     X     |      X  |            X    |       X  |
+| It4       | RF.ID.04                               | CDU10                   | Descubrimiento de datos en repositorios         | Interfaz para explorar y solicitar datos  |       X     |      X    |     X   |      X          |     X    |
+| It5       | RF.ID.03                               | CDU9                    | Solicitar reportes y alertas de calidad         | Interfaz para solicitar reportes          |     X       |    X      |    X    |      X         |  X      |
 
 # 6. Planificación
 

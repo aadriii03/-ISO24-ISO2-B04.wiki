@@ -178,6 +178,8 @@ Con todo esto lo que queremos reflejar es:
 
 # 5. Estimaciones de tiempo
 
+*Observación:* en la planificación (la nueva realizada, tras corregir los errores en la estructura) teníamos planificadas más iteraciones, pero el profesor nos indicó que hiciéramos entre 2 y 3 de ahí que solo tengamos rellenas 2 iteraciones del servidor y una del cliente.
+
 ## 5.1. Planificación de las iteraciones del Servidor
 
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del servidor                         | Requisitos | Análisis | Diseño | Implementación | Pruebas |

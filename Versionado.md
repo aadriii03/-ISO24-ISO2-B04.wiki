@@ -18,6 +18,6 @@
 |                  |    |                                              | Participantes: Adrián, Sergio, Laura, Jerónimo, Diego, Víctor                                             |
 
 Tras cada iteración se generaba un componente, en nuestro caso particular solo hemos podido generar con el tiempo que teníamos disponible un total de 3 componente (dos de servidor y uno de cliente). Al implementar un CDU por iteración, solo tenemos una única versión del componente la "1.0.0". 
-
+Cabe destacar que los commits y las fechas indicadas son los correspondientes del merge al finalizar la iteracion y asegurar que es correcta desde la rama de la iteracion a la rama principal por ejemplo: It1-Servidor -> Servidor
 
 

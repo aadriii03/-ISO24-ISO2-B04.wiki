@@ -12,6 +12,9 @@
 
 ## Diagrama de clases
 
+![image](https://github.com/user-attachments/assets/35eced87-709c-4eee-b130-2422ddcc6eec)
+
+
 # Implementación
 ![image](https://github.com/user-attachments/assets/fc58b37a-7898-4b28-8198-6fc4e53e05d0)
 

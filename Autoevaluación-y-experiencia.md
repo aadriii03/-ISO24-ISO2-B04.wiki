@@ -39,3 +39,11 @@ Por lo demás, felicito al profesorado por la magnífica práctica que nos han f
 
 ### ¿En qué he mejorado como ingeniero software?
 He mejorado sobre todo en la toma de decisiones, así como saber mantener la templanza ante un problema de gran calibre (en nuestro caso cuando tuvimos el problema con la estructura cliente/servidor , lo cual, fue sin duda un punto crítico en el proyecto). He entendido el funcionamiento de herramientas como visual paradigm (a nivel de proyecto y versionado), Maven, entre otras... Por tanto, creo que salgo algo más preparado y entendiendo lo realmente importante de los proyectos.
+
+## Laura Díaz Mondéjar
+
+### Opinión personal
+Este proyecto, ha sido uno de los mejores que hemos realizado a lo largo de la carrera. Quizás no tiene un grado de exigencia tan alto como otros, pero el hecho de tener que trabajar en equipos de 6 con la dificultad que eso conlleva, seguir a raja tabla una planificación, así como aprender a usar las distintas herramientas hacen que la práctica a nivel de gestión sea de las más completas y reales que hemos realizado (lo cual siempre es útil). Pienso que el trabajo realizado por el profesorado ha sido muy bueno y el ambiente que se respiraba (en nuestro caso en el laboratorio de los viernes con Ismael) hacía que tuviesemos ganas de asistir a las clases y de seguir con el trabajo. Quizás como ha mencionado mi compañero hay aspectos de la práctica que no quedan claros y que sería bueno profundizar en ellos para evitar los cambios de planificación, agobios... Por lo demás, solo puedo decir que me ha encantado trabajar en este proyecto y enfrentarme a lo que será nuestra vida laboral a futuro.
+
+### ¿En qué he mejorado como ingeniero software?
+Pienso que he mejorado en muchos aspectos, el principal, sin duda, el trabajo en grupo (ya que no es fácil coordinarse en grupos tan grandes y con tantas líneas de comunicación). También, el apartado de testing me ha enseñado en profundidad a como usar herramientas como jUnit que nos automatizan algo más las pruebas sobre nuestro código. Siento que tras este laboratorio, soy algo más ingeniera que antes, lo cual, me llena de satisfacción y me motiva a seguir trabajando.

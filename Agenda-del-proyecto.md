@@ -26,7 +26,7 @@ Hicimos un análisis en profundidad de esto para obtener ciertos datos relevante
 
 ![image](https://github.com/user-attachments/assets/391d2395-14ca-4abe-8298-0ce63455e205)
 
-Esto son graficas que aportan informaciones concretas, en cuanto al coste hay que decir que salvo en la iteración 1 del servidor (por poco) nos pasamos de la estimación que re realizo, pero en las dos anteriores íbamos bajo coste entonces acabamos con un balance positivo al final de las 3 iteraciones, es decir, acabamos bajo coste y en agenda. 
+Esto son graficas que aportan informaciones concretas, en cuanto al coste hay que decir que salvo en la iteración 1 del cliente (por poco) nos pasamos de la estimación que re realizo, pero en las dos anteriores íbamos bajo coste entonces acabamos con un balance positivo al final de las 3 iteraciones, es decir, acabamos bajo coste y en agenda. 
 
 ![image](https://github.com/user-attachments/assets/19bf1061-de2f-4607-9b1b-2d0fe073da99)
 

@@ -182,7 +182,7 @@ Con todo esto lo que queremos reflejar es:
 
 | Iteración | RF                                      | CDU                     | Definición                                        | Rol del servidor                         | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |-----------|-----------------------------------------|-------------------------|-------------------------------------------------|------------------------------------------|------------|----------|--------|----------------|---------|
-| It1       | RF.PD.01, RF.PD.09                     | CDU1             | Configurar proyectos y describir metadatos      | Procesar datos de proyectos y gestionar metadatos |            |          |        |                |         |
+| It1       | RF.PD.01, RF.PD.09                     | CDU1             | Configurar proyectos y describir metadatos      | Procesar datos de proyectos y gestionar metadatos |      4      |     4     |   4     |      3          |     1    |
 | It2       | RF.PD.02, RF.GS.01, RF.PD.04 RF.UM.01 |  CDU7        | Gestión de permisos, colaboradores y dominios  | Proveer APIs para asignación y permisos  |            |          |        |                |         |
 | It3       | RF.PD.03, RF.GC.01                     | CDU5             | Clasificar datos y medir calidad                | Gestionar categorías y cálculos de calidad |            |          |        |                |         |
 | It4       | RF.PD.05, RF.GC.03                     | CDU9                    | Aprobación/rechazo de flujos y generación de reportes | Proveer lógica para flujos y reportes   |            |          |        |                |         |

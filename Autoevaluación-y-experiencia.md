@@ -48,8 +48,9 @@ Este proyecto, ha sido uno de los mejores que hemos realizado a lo largo de la c
 ### ¿En qué he mejorado como ingeniero software?
 Pienso que he mejorado en muchos aspectos, el principal, sin duda, el trabajo en grupo (ya que no es fácil coordinarse en grupos tan grandes y con tantas líneas de comunicación). También, el apartado de testing me h enseñado en profundidad a como usar herramientas como jUnit que nos automatizan algo más las pruebas sobre nuestro código. Siento que tras este laboratorio, soy algo más ingeniera que antes, lo cual, me llena de satisfacción y me motiva a seguir trabajando.
 
-##Diego Gonzalez Perez-Serrano
-###Opinion Personal
+## Diego Gonzalez Perez-Serrano
+
+### Opinion Personal
 Este proyecto ha sido algo tedioso al principio para adaptarnos al modelo del proyecto pero solucionando los errores que hemos ido detectando hemos podido ir haciendo el trabajo , me hubiese gustado saber al principio alguna información que se nos ha dado en clases avanzadas , también me hubiese gustado que en algunas clases las cuales se nos ha dado tiempo para trabajar se hubiese invertido en la explicación mas detallada de los pdf :T.02.01-SQUARE y PR.04_ES_v1.13.pdf. Me gustaría también haber tenido mas información sobre el apartado de testing ya que a la hora de hacerlo no hay mucha.
 
 ### ¿En qué he mejorado como ingeniero software?
